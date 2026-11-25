@@ -194,3 +194,7 @@ submission.csv
 /experiments/fomo_200k/results-*/**/progress.json
 /experiments/gpu_lr_sweep/*/HANDOFF*.md
 /experiments/gpu_lr_sweep/*/experiments/
+
+# Generated output from the archived DTNet training run
+/experiments/archive/DuyToan/best/curves.png
+/experiments/archive/DuyToan/checkpoints/log.csv
