@@ -23,6 +23,7 @@
 
 extern const uint8_t kModelData[] asm("_binary_fomo_pilot_int8_tflite_start");
 extern const uint8_t kFomo100kModelData[] asm("_binary_fomo100k_int8_tflite_start");
+extern const uint8_t kFomo200kModelData[] asm("_binary_fomo200k_int8_tflite_start");
 extern const uint8_t kBBoxModelData[] asm("_binary_mbv2_05_bbox_int8_tflite_start");
 extern const uint8_t kDTNetCompressed[] asm("_binary_dtnet_model_zlib_start");
 extern const uint8_t kDTNetCompressedEnd[] asm("_binary_dtnet_model_zlib_end");
@@ -35,7 +36,7 @@ constexpr size_t kArenaBytes = 4 * 1024 * 1024;
 constexpr TickType_t kReadTimeout = pdMS_TO_TICKS(2000);
 constexpr TickType_t kWriteTimeout = pdMS_TO_TICKS(500);
 
-enum class Model : uint8_t { Fomo, BBox, DTNet, Fomo100k, Unavailable };
+enum class Model : uint8_t { Fomo, BBox, DTNet, Fomo100k, Fomo200k, Unavailable };
 
 struct ModelInfo {
     const char* id;
@@ -51,11 +52,12 @@ constexpr ModelInfo kModels[] = {
     {"mbv2_05_bbox", "MobileNetV2 0.5 bbox - 168,504 params (epoch 16)", 168504, 128, 96, BBOX_MODEL_SHA},
     {"dtnet", "DTNet - 197,647 params", 197647, 320, 240, DTNET_MODEL_SHA},
     {"fomo_100k", "FOMO - 98,088 params (epoch 61)", 98088, 128, 96, FOMO100K_MODEL_SHA},
+    {"fomo_200k", "FOMO - 196,296 params (background, score 0.70)", 196296, 128, 96, FOMO200K_MODEL_SHA},
 };
 static_assert(std::size(kModels) == static_cast<size_t>(Model::Unavailable));
 
 constexpr bool IsFomo(Model model) {
-    return model == Model::Fomo || model == Model::Fomo100k;
+    return model == Model::Fomo || model == Model::Fomo100k || model == Model::Fomo200k;
 }
 
 uint8_t* LoadDTNet() {
@@ -119,7 +121,7 @@ public:
 
         dtnet_scratch_ = static_cast<dtnet::Scratch*>(heap_caps_malloc(sizeof(dtnet::Scratch),MALLOC_CAP_SPIRAM | MALLOC_CAP_8BIT));
         if(!dtnet_scratch_) return "psram_decoder";
-        return Select(Model::Fomo);
+        return Select(Model::Fomo200k);
     }
 
     const char* Select(Model selected) {
@@ -128,6 +130,7 @@ public:
         switch (selected) {
             case Model::Fomo: data = kModelData; break;
             case Model::Fomo100k: data = kFomo100kModelData; break;
+            case Model::Fomo200k: data = kFomo200kModelData; break;
             case Model::BBox: data = kBBoxModelData; break;
             case Model::DTNet:
                 if (!dtnet_model_) dtnet_model_ = LoadDTNet();
@@ -241,7 +244,8 @@ public:
                                   d.x1, d.y1, d.x2, d.y2, d.x, d.y, d.cells);
                 separator = ",";
                 return output_ok;
-            }, active_ == Model::Fomo100k ? FOMO100K_SCORE_THRESHOLD : fomo::kThreshold);
+            }, active_ == Model::Fomo200k ? FOMO200K_SCORE_THRESHOLD :
+               active_ == Model::Fomo100k ? FOMO100K_SCORE_THRESHOLD : fomo::kThreshold);
         } else if(active_ == Model::DTNet) {
             const bbox::Tensor cls{fine_->data.int8,30,40,fine_->params.scale,fine_->params.zero_point};
             const bbox::Tensor box{coarse_->data.int8,30,40,coarse_->params.scale,coarse_->params.zero_point};

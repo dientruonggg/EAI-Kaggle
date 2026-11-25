@@ -21,6 +21,15 @@ endif()
 target_add_binary_data(${COMPONENT_LIB} "${fomo100k_model}" BINARY ALIGN 16)
 target_compile_definitions(${COMPONENT_LIB} PRIVATE FOMO100K_MODEL_SHA="${fomo100k_model_sha}" FOMO100K_SCORE_THRESHOLD=0.70F)
 
+set(fomo200k_model "${CMAKE_CURRENT_LIST_DIR}/../../../fomo_200k/results-hyperparameters-20261123/long-winner/fomo200k_int8.tflite")
+set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS "${fomo200k_model}")
+file(SHA256 "${fomo200k_model}" fomo200k_model_sha)
+if(NOT fomo200k_model_sha STREQUAL "269383c336e4fc38230d5e0b3b57eba7ec4200ca11cce182663bfe233749653a")
+    message(FATAL_ERROR "Unexpected background-trained FOMO 196k SHA-256: ${fomo200k_model_sha}")
+endif()
+target_add_binary_data(${COMPONENT_LIB} "${fomo200k_model}" BINARY ALIGN 16)
+target_compile_definitions(${COMPONENT_LIB} PRIVATE FOMO200K_MODEL_SHA="${fomo200k_model_sha}" FOMO200K_SCORE_THRESHOLD=0.70F)
+
 set(bbox_model "${CMAKE_CURRENT_LIST_DIR}/../../../mobilenet_bbox05/export-20261121-ep16/mobilenet_bbox05_int8.tflite")
 set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS "${bbox_model}")
 file(SHA256 "${bbox_model}" bbox_model_sha)
@@ -36,7 +45,7 @@ file(SHA256 "${dtnet_model}" dtnet_model_sha)
 if(NOT dtnet_model_sha STREQUAL "e09e29a9a508313bae4b902590084da1abf0dff5312deaa400ef6b8e2725fbde")
     message(FATAL_ERROR "Unexpected frozen DTNet SHA-256: ${dtnet_model_sha}")
 endif()
-# Keep all four models in the existing 1 MiB app partition. ESP32-S3 ROM inflates DTNet into PSRAM on first selection.
+# ESP32-S3 ROM inflates DTNet into PSRAM on first selection.
 set(dtnet_compressed "${CMAKE_CURRENT_BINARY_DIR}/dtnet_model.zlib")
 execute_process(COMMAND "${PYTHON}" -c
     "import pathlib,sys,zlib; pathlib.Path(sys.argv[2]).write_bytes(zlib.compress(pathlib.Path(sys.argv[1]).read_bytes(), 9))"

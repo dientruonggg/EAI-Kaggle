@@ -1,10 +1,20 @@
-# Firmware lab đa mô hình · 21/11/2026
+# Firmware lab đa mô hình
+
+## Web test FOMO 196k · 25/11/2026
+
+Firmware bổ sung `fomo_200k`, FOMO 196.296 tham số có train ảnh nền, và chọn model này khi khởi động. Artifact: `experiments/fomo_200k/results-hyperparameters-20261123/long-winner/fomo200k_int8.tflite`, 280.216 byte, SHA-256 `269383c336e4fc38230d5e0b3b57eba7ec4200ca11cce182663bfe233749653a`. Ngưỡng softmax 0,70 ưu tiên giảm báo nhầm. Các model cũ vẫn có thể chọn trên web qua danh sách từ `FOMO_READY`.
+
+`partitions.csv` giữ nguyên NVS, PHY và offset app 0x10000, tăng factory app lên 2 MiB để chứa cả năm model. Khi nâng kit từ bản app 1 MiB, phải sao lưu flash và kiểm tra bảng phân vùng thực tế trước; chỉ dùng bảng mới nếu không có phân vùng khác trong vùng mở rộng 0x110000–0x210000. Cần nạp cả bảng phân vùng tại 0x8000 và app; không chỉ nạp app như các lượt cũ.
+
+Đã build và nạp bản năm model trên kit USB hiện tại. App 1.313.632 byte; esptool xác minh hash sau ghi. Log khởi động xác nhận đúng SHA FOMO 196k và arena dùng 433.548 byte. Web test qua HTTP → USB → ESP đổi cả năm model và suy luận thành công, sau đó giữ `fomo_200k`. Trên ảnh validation `06456` chuyển JPEG quality 95, model trả 6/7 vật thể (thiếu `book`), Invoke 563,988 ms. Ảnh xám đồng nhất trả 0 vật thể. Đây là smoke test triển khai, không thay thế đánh giá camera thực tế. Bộ kiểm tra host gồm 14 test đã qua, hai decoder native bbox/DTNet cũng đã qua.
+
+## Bản bốn model · 21/11/2026
 
 Firmware chứa FOMO 20.952 và 98.088 tham số, MobileNetV2 0.5 bbox epoch 16 và DTNet Full-6K. Khi đổi model, firmware hủy `MicroInterpreter` cũ và tái dùng arena 4 MiB PSRAM. Arena đã đo lần lượt 233.596, 428.012, 277.848 và 1.564.280 byte. DTNet được nén zlib trong app và giải nén một lần vào PSRAM khi chọn lần đầu. CMake kiểm hash model gốc và ESP32-S3 kiểm checksum zlib khi giải nén.
 
 `FOMO MODEL <id>` nhận `fomo`, `fomo_100k`, `mbv2_05_bbox` hoặc `dtnet`. `FOMO_READY` trả `model_id`, width/height/bytes, SHA và danh sách model. Frame sau đó dùng `FOMO 36864` cho input 128×96 hoặc `FOMO 230400` cho DTNet 320×240. Kết quả kèm `model_id`. Khi đổi thất bại, firmware thử khôi phục FOMO 20k và báo lỗi. Host đóng serial để tránh gắn nhầm phản hồi.
 
-Model và hash được khóa trong `main/CMakeLists.txt`. Trước khi build từ clone mới, lấy ba bản xuất lab từ bộ artifacts nội bộ và đặt tại đúng đường dẫn dưới đây. DTNet có sẵn trong repo.
+Model và hash được khóa trong `main/CMakeLists.txt`. Bản năm model cần cả FOMO 196k ở trên và ba bản xuất lab dưới đây. Đặt các tệp tại đúng đường dẫn trước khi build. DTNet có sẵn trong repo.
 
 - FOMO: `experiments/small_detectors/coco_eai_artifacts/fomo_pilot_int8.tflite`.
 - FOMO 100k epoch 61: `experiments/fomo_100k/export-20261123-e61/fomo100k_int8.tflite`, 163.216 B, SHA `dace59d1f1ed08080ca514287d8c635b0af85828058aee49b242454ced2e099a`, threshold 0,70. Trên 600 ảnh validation, F1 tâm vật thể đạt 81,11% INT8, tăng 4,97 điểm phần trăm so với epoch 5.
