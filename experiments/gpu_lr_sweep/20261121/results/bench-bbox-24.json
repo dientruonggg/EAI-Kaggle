@@ -1,0 +1,17 @@
+{
+  "model": "bbox",
+  "batch": 24,
+  "devices": [
+    "/job:localhost/replica:0/task:0/device:GPU:0",
+    "/job:localhost/replica:0/task:0/device:GPU:0"
+  ],
+  "warmup_steps": 5,
+  "timed_steps": 20,
+  "seconds": 0.26041460398118943,
+  "images_per_sec": 1843.214599572426,
+  "gpu_allocator": {
+    "current": 5192960,
+    "peak": 198822144
+  },
+  "host_peak_rss_kib": 1642708
+}

@@ -1,0 +1,144 @@
+{
+  "model": "mobilenet_bbox05_int8.tflite",
+  "model_sha256": "afff2b4f766a2ec96ad5016175ea455f7fd42141f993b3a70ee5f143657b5f20",
+  "model_bytes": 302688,
+  "parameters_including_bn": 168504,
+  "checkpoint": "epoch-16.weights.h5",
+  "checkpoint_sha256": "1e217ff580f26fd9d4fc008e3fb15789bad122c4f5b0d7342df691655dbb6822",
+  "split_sha256": "52df45d65c5b61ec59ebd1c38c34da586108d6a77a6e7cc69c6686a3d4279ef1",
+  "h5_sha256": "5c9415fd2486b2d10cd66a8406449fe72163597c085fba245d6e3107be0a564b",
+  "threshold": 0.65,
+  "decoder_reference": "../contract-draft.md",
+  "ap_score_floor": 0.02,
+  "nms_iou": 0.5,
+  "max_detections": 100,
+  "anchors_wh_input_pixels": {
+    "8": [
+      [
+        6,
+        8
+      ],
+      [
+        10,
+        12
+      ],
+      [
+        15,
+        18
+      ]
+    ],
+    "16": [
+      [
+        20,
+        24
+      ],
+      [
+        30,
+        36
+      ],
+      [
+        46,
+        56
+      ]
+    ]
+  },
+  "anchor_fields": [
+    "tx",
+    "ty",
+    "tw",
+    "th",
+    "objectness",
+    "bottle",
+    "cup",
+    "phone",
+    "book",
+    "mouse",
+    "box",
+    "toy_car"
+  ],
+  "input": {
+    "position": 0,
+    "index": 0,
+    "name": "rgb_normalized",
+    "shape": [
+      1,
+      96,
+      128,
+      3
+    ],
+    "axes": [
+      "batch",
+      "row",
+      "column",
+      "RGB"
+    ],
+    "dtype": "int8",
+    "scale": 0.007812379859387875,
+    "zero_point": 0
+  },
+  "outputs": [
+    {
+      "position": 0,
+      "index": 143,
+      "name": "Identity",
+      "shape": [
+        1,
+        12,
+        16,
+        36
+      ],
+      "axes": [
+        "batch",
+        "row",
+        "column",
+        "anchor*12+field"
+      ],
+      "dtype": "int8",
+      "scale": 0.10944556444883347,
+      "zero_point": 30,
+      "stride": 8
+    },
+    {
+      "position": 1,
+      "index": 139,
+      "name": "Identity_1",
+      "shape": [
+        1,
+        6,
+        8,
+        36
+      ],
+      "axes": [
+        "batch",
+        "row",
+        "column",
+        "anchor*12+field"
+      ],
+      "dtype": "int8",
+      "scale": 0.41946232318878174,
+      "zero_point": 33,
+      "stride": 16
+    }
+  ],
+  "classes": [
+    "bottle",
+    "cup",
+    "phone",
+    "book",
+    "mouse",
+    "box",
+    "toy_car"
+  ],
+  "schema": 3,
+  "operators": {
+    "ADD v2": 8,
+    "CONCATENATION v2": 1,
+    "CONV_2D v3": 30,
+    "DEPTHWISE_CONV_2D v3": 14,
+    "RESIZE_NEAREST_NEIGHBOR v3": 1
+  },
+  "tensor_types": {
+    "INT8": 99,
+    "INT32": 45
+  }
+}

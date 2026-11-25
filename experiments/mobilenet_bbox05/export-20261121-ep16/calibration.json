@@ -1,0 +1,2887 @@
+{
+  "split_sha256": "52df45d65c5b61ec59ebd1c38c34da586108d6a77a6e7cc69c6686a3d4279ef1",
+  "split": "train",
+  "seed": 20261121,
+  "images": [
+    {
+      "id": "04466",
+      "image_sha256": "c6a59bf4d66eb3c4cc3ec478ff84f2c575950b202813371c8ad404de5387ab11",
+      "label_sha256": "71015df10ac0dd8832281e3ac7511d2054c00956e558c999887bd96bd9578b04",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "group": "04466"
+    },
+    {
+      "id": "03141",
+      "image_sha256": "70d23e2bfa72e524eb4b9f289fbb35c341dc36261eeb50db1183f791d34efb79",
+      "label_sha256": "a6336ee55b3f519bda82b9c674f8ac9b86e68039b03147c1798d3ca674a94495",
+      "objects_per_class": [
+        2,
+        2,
+        1,
+        1,
+        2,
+        2,
+        1
+      ],
+      "group": "03141"
+    },
+    {
+      "id": "01719",
+      "image_sha256": "f7da48f690315ea2b5ed3f9ef1f1819979b62ead33db908d95dc8d9bc7f80b86",
+      "label_sha256": "1893673ca5a9e4f67ec1096acabf2a8136d04eb9e75745c594ad3e8d8189ffdd",
+      "objects_per_class": [
+        1,
+        1,
+        2,
+        1,
+        0,
+        1,
+        1
+      ],
+      "group": "01719"
+    },
+    {
+      "id": "08428",
+      "image_sha256": "5c36b721d0ee0f2b70fb4646c206f5f06c62d5d4873fe534de986d2a26543e4d",
+      "label_sha256": "55359afbc2dbbd6d25dd310535d5dca61856d6435976bc27cc026c25eba8f875",
+      "objects_per_class": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "group": "08428"
+    },
+    {
+      "id": "05281",
+      "image_sha256": "8d89fd6f6b50a55db6c2c6fef86d3f9645479f58b86d1409eb06de318421bb99",
+      "label_sha256": "f2e19f516ed9898c77621dee3e269974df34c9afe1df9952deef897756588624",
+      "objects_per_class": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "group": "05281"
+    },
+    {
+      "id": "04620",
+      "image_sha256": "e71d20de28a927e14eb7425a5de0f58483153b21f703ba6512bf5965e596d566",
+      "label_sha256": "9e6e6a6eedb5ffc65ab7edfcb1a79ebd7df0d3646d3b93891be1bc9b0bbb00fb",
+      "objects_per_class": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "group": "04620"
+    },
+    {
+      "id": "06558",
+      "image_sha256": "95ecd98d5bc7102b7b9ba7d25d634418a0f33ce73b2d8c52ac6281db74baf88f",
+      "label_sha256": "48a2a2b982e50c3f7a7c7357393903ba53477f2c789a636a83b1e4a79012a544",
+      "objects_per_class": [
+        0,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1
+      ],
+      "group": "06558"
+    },
+    {
+      "id": "06044",
+      "image_sha256": "f6d61361f8ac540888b4dd790eb1cee67d86bcebd8fb9618509061034a5071f8",
+      "label_sha256": "08865540383aca0204eeccf5573d710b475423ca08b6a1e4c2f3e637c6c04b04",
+      "objects_per_class": [
+        2,
+        1,
+        1,
+        1,
+        0,
+        2,
+        1
+      ],
+      "group": "06044"
+    },
+    {
+      "id": "05596",
+      "image_sha256": "cdb5307a96531f26a3648b4adaccc8c36a2e4e7c551878d0eb7688785b49f093",
+      "label_sha256": "738e4e6e87e0f40e6428f34eb1be0c20bf1ac544b3d91f21ea815d3d41ee556e",
+      "objects_per_class": [
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "group": "05596"
+    },
+    {
+      "id": "05246",
+      "image_sha256": "ae3973af17b78f34ef109cd54cc7ea7489939dd98152d586b3af2a72e11f5b5e",
+      "label_sha256": "695d994bc53c4dc2a8fffd5e7e685e8ccc917ff721d5714cd6df09831d4c2133",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "group": "05246"
+    },
+    {
+      "id": "05236",
+      "image_sha256": "a06f26b7102683139cf43860829c5bf3dae9791cc39da65f3cd3092deb967eed",
+      "label_sha256": "2f56f45b61d49d4c2c4e5a944c93dabfe309ddfe1c3ceb89e61bf77a07cde3dc",
+      "objects_per_class": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        2,
+        0
+      ],
+      "group": "05236"
+    },
+    {
+      "id": "06660",
+      "image_sha256": "d6096207f7b6e9682b74ff2a2b02b5044b28c593ef31f9dc4f05b2606a29925e",
+      "label_sha256": "1ebc82ce1501d2af09df3ee6569e53fa13f13279360b55a76ac1dee2556186a1",
+      "objects_per_class": [
+        0,
+        1,
+        2,
+        0,
+        1,
+        2,
+        2
+      ],
+      "group": "06660"
+    },
+    {
+      "id": "03991",
+      "image_sha256": "4141264c9d6cf5f16b18278ae9809aaade5ac057bcb77342a62852976641224b",
+      "label_sha256": "cae409340d315f099c4aa39c7ee2418e5da527c5f5835c192b418f19d7058dbd",
+      "objects_per_class": [
+        1,
+        1,
+        3,
+        0,
+        1,
+        1,
+        2
+      ],
+      "group": "03991"
+    },
+    {
+      "id": "05873",
+      "image_sha256": "f7decea3bd489d592aba0027401284c1d4793a32826e51f46cc224d8bf2b8b83",
+      "label_sha256": "532875613c4517dfcc98ebc0393b264ee5e895a207de7c45708d5de27e2f206b",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "group": "05873"
+    },
+    {
+      "id": "07343",
+      "image_sha256": "c67f930697c61e99859381d0815b33850a774de751a9a46bbdd179dc49ab11e8",
+      "label_sha256": "49c552fdee3ae5e13174ef758d8d6b6f7e9a0fe03e6e2c21a96f72dda984bece",
+      "objects_per_class": [
+        2,
+        0,
+        1,
+        1,
+        2,
+        1,
+        2
+      ],
+      "group": "07343"
+    },
+    {
+      "id": "00641",
+      "image_sha256": "22839e8b5e68a5b66a3757ff6f2c028de76bd6ba06bfbe1001f71ca759483761",
+      "label_sha256": "a75f7d54bc571d5d918fc0e0952a4c8af7ba77d4c9537922d714750ac8d9232f",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "group": "00641"
+    },
+    {
+      "id": "00707",
+      "image_sha256": "094b61e0bb6ec70a48bc65565e9a057c78afd967be068c6ee497d911a69b035f",
+      "label_sha256": "185e0bf497902bf3a5ef6620203d6bcc00689d40588cbfdf4624b74c8c4a6d84",
+      "objects_per_class": [
+        1,
+        1,
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      "group": "00707"
+    },
+    {
+      "id": "04310",
+      "image_sha256": "7d8507c8d99a4860543950430f506f05ae569a52bad507cf7c6536c06ca1b98a",
+      "label_sha256": "36f699049d7841f9144068467398555e0e4179ae26a416cdab481a61129a8f4c",
+      "objects_per_class": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "group": "04310"
+    },
+    {
+      "id": "02214",
+      "image_sha256": "20967922f334bce4c4e8da43b0e1ebdaa2e91a4ba450e7c3509497bab0bd3dbf",
+      "label_sha256": "765896c6bec6cdacd8a5586e5bf36af78a6f55d3f42ed79f24daf6b27ba834b4",
+      "objects_per_class": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        2,
+        3
+      ],
+      "group": "02214"
+    },
+    {
+      "id": "02743",
+      "image_sha256": "2531a3d35087840f20b3f009f698e608ed0835c02e59ec74085b61a52d84e40c",
+      "label_sha256": "97c3c6b02e63a3da97514775e50b81dda8e713b12dda8c5a9c81a6f97fd8667b",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "group": "02743"
+    },
+    {
+      "id": "03025",
+      "image_sha256": "07042ca50b07a72f1f5bef7b23512846a3c326a8ee527ee8cbac004a0dcd62bb",
+      "label_sha256": "f63e579c0ef0e9e3c4b23d0d2b4f0a55b74aff4bcdafba2277e0e3cdeded1fab",
+      "objects_per_class": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "group": "03025"
+    },
+    {
+      "id": "04643",
+      "image_sha256": "4f8d7bf49e62b1110b51dfcbdbfefc60d0cdd2f5085eb73be71b69603662e8aa",
+      "label_sha256": "477e191b9c27da7cc5b1aefdf412c2bcf759b4ff50998f649a0f1957a9b5aded",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "group": "04643"
+    },
+    {
+      "id": "07973",
+      "image_sha256": "764783ab89569655aacbdaaf77b64ddb558afc707bdcde1cecee39e990c50be7",
+      "label_sha256": "5181762c3cb0236643b157d2470a31e34947fe58d24758d611e744381b8ea114",
+      "objects_per_class": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "group": "07973"
+    },
+    {
+      "id": "01600",
+      "image_sha256": "cbe40a7af64156e800e89494f9430437b28d1ff02e66fda7d7fa3baabe0b6e9f",
+      "label_sha256": "efeec174968333f453803a471b122c38e3727df2ea5ee1faa495a16c35a2d007",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "group": "01600"
+    },
+    {
+      "id": "08764",
+      "image_sha256": "d2a295d4165052cbf308b74ac0f0aa812a443cf4ee401b34bb11af3bb9271811",
+      "label_sha256": "0d8d3877d27e2afad3d8bc81bc00296d9b95919f5261ef31e91cd0d4d8d0ab8b",
+      "objects_per_class": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "group": "08764"
+    },
+    {
+      "id": "08833",
+      "image_sha256": "caa49261ff997fc7319bfb92fae4817ac4ade99e78b620681f13cfb4dd291739",
+      "label_sha256": "dd57b191e987bd57b242ad5eeae88043b695b2a947917126d9bc83fabb20d1d1",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "group": "08833"
+    },
+    {
+      "id": "08678",
+      "image_sha256": "d37e177cc91feb3c1de2ca9af2cb41f3f4b164c628ddc8ce92374f1370da7b52",
+      "label_sha256": "3a8dd60122fa341f0f6283057e1e39c4d11b93d0a317079e1c966191203749c5",
+      "objects_per_class": [
+        2,
+        0,
+        1,
+        1,
+        1,
+        3,
+        2
+      ],
+      "group": "08678"
+    },
+    {
+      "id": "06930",
+      "image_sha256": "5e4830bc7667fe92f283cc9068fe30d665218e0fa5566f8c6b9be55457c051e0",
+      "label_sha256": "d00742886b03d9c58ba53cc20af1afa92ae3e2449e48667e329f39a982975b34",
+      "objects_per_class": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "group": "06930"
+    },
+    {
+      "id": "04437",
+      "image_sha256": "9dd3e9b494ddcd8bb349c31bdc8f272aaf4f99b554a2107be3e3128a91679744",
+      "label_sha256": "9008b70ade17dce75ae1121e9d19ca7bba5c53a5151fa1e36d22cb17a460a015",
+      "objects_per_class": [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "group": "04437"
+    },
+    {
+      "id": "02427",
+      "image_sha256": "6379176e74b829a8392815c8050ac45024c7c0a3b7a4a092601e58e378193c68",
+      "label_sha256": "78833061455ef3ee5ef017268043b6a605fa3589828c83849b0f0e9cfe551999",
+      "objects_per_class": [
+        2,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "group": "02427"
+    },
+    {
+      "id": "09291",
+      "image_sha256": "a0d019c514490a4b72d2c53a7d5fe394a78908190aead473948e19455138ce50",
+      "label_sha256": "e73dcfc84ac25eef57c64205a373bfd76592c4a0db1742443f5199dd57a38cd7",
+      "objects_per_class": [
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "group": "09291"
+    },
+    {
+      "id": "08012",
+      "image_sha256": "8ba9b87489b5c78c11b5e50fd81bb54b642a31debef34d413b848970f3eb2b40",
+      "label_sha256": "55fa2bf6c7e98505438f499058e487ace50f826caeac23a2fe7b452d27ec8de6",
+      "objects_per_class": [
+        1,
+        1,
+        2,
+        1,
+        0,
+        1,
+        0
+      ],
+      "group": "08012"
+    },
+    {
+      "id": "03928",
+      "image_sha256": "a62291a9263c295d42a05a97e9073331bfbae5a50ea730e5e0195758aff2fd74",
+      "label_sha256": "c639d3e63dbcaad21c734608155e5c09f57ec74190176368be90580b17695bae",
+      "objects_per_class": [
+        2,
+        1,
+        1,
+        2,
+        1,
+        1,
+        3
+      ],
+      "group": "03928"
+    },
+    {
+      "id": "04921",
+      "image_sha256": "7c4219b8ffd788aa90753866821d1e1ae6411c90e32f896fb117c3f6e7e27e27",
+      "label_sha256": "86f243c9cf5f463f79ec21e5ebdb4c7558640723751d86f02db7dab81f363261",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "group": "04921"
+    },
+    {
+      "id": "08191",
+      "image_sha256": "0ee603bd892b8ff4f658ba811ebba9609a84d4ef1a0dc31cc65df5bb3d6f531e",
+      "label_sha256": "8d0e328d884f0cd70e3ea5582712e79e9ee416a5755344e16036361be3d2ba68",
+      "objects_per_class": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "group": "08191"
+    },
+    {
+      "id": "03558",
+      "image_sha256": "81bf09b4e2e7e8f1559db5a1a158390b7f4ba410e083fd59735aaea925c0ba1c",
+      "label_sha256": "80c7f2532ed4c3ef1ae90f23b8a88944ca40ee81c433a8fdf681ef2ae1490273",
+      "objects_per_class": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "group": "03558"
+    },
+    {
+      "id": "01540",
+      "image_sha256": "91bbb399883e55e58a68d5f8310b9d4cdc051f524f522dbc0be98a39b827b024",
+      "label_sha256": "72a17eb45d1b1e41c41862bc34796c11408a8340c62257d28224d69990217d29",
+      "objects_per_class": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "group": "01540"
+    },
+    {
+      "id": "00235",
+      "image_sha256": "2f50282bd37f7a06ee73939cd276ba68286b184fd2d2044589157f7723ba5bb5",
+      "label_sha256": "0465ec1a4a2c7f41fb87b60cf6a28d7c24ce181ccd163b9d99f612072d4a9271",
+      "objects_per_class": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "group": "00235"
+    },
+    {
+      "id": "04810",
+      "image_sha256": "43cf1cbeb345a1a1501182e8c6ec53d71141b9fd7e3e1c6f30b7f8c4e674c1bb",
+      "label_sha256": "38a09fc8012d5fbee22af41f37ee452efcf2c2fb63e262898b8602845b95df24",
+      "objects_per_class": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "group": "04810"
+    },
+    {
+      "id": "01053",
+      "image_sha256": "d97b22bd25bc218a14dc74d1c9855a76098cd62736818d9192409be1b70b346f",
+      "label_sha256": "b54476c075e4e51d995e66d840ed25c3f437f9f0021b17bac7de5c4f09fb50c9",
+      "objects_per_class": [
+        1,
+        0,
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      "group": "01053"
+    },
+    {
+      "id": "01415",
+      "image_sha256": "c1abd1a159360eb959a9d802d7fd995ddb6869b960467c5382f5c6fa7913b97c",
+      "label_sha256": "d664874b694469ce6e5ec9466bd5991492c5761c0383a039761e3115dedb4c35",
+      "objects_per_class": [
+        1,
+        2,
+        1,
+        0,
+        0,
+        2,
+        1
+      ],
+      "group": "01415"
+    },
+    {
+      "id": "04022",
+      "image_sha256": "4aa739ba67853c7e8c38d829797138b721965e5ef2f1a54e0f0cd3af72d9f1c2",
+      "label_sha256": "e96f54d5173c437e5e2d72a28be3119491b228366cb5804e22d9537945c2fdb1",
+      "objects_per_class": [
+        2,
+        1,
+        2,
+        3,
+        1,
+        1,
+        2
+      ],
+      "group": "04022"
+    },
+    {
+      "id": "05253",
+      "image_sha256": "69c36e7dea7ea7f27a61548b2481ebd77c15d2d8b29f320d588ff996374ec99a",
+      "label_sha256": "ec2082f1c3710931c089f9e10a6b52d8eed1bb60993d462da3b50b822ab8dffc",
+      "objects_per_class": [
+        2,
+        1,
+        1,
+        1,
+        3,
+        1,
+        1
+      ],
+      "group": "05253"
+    },
+    {
+      "id": "05925",
+      "image_sha256": "fd68b1c74203898e3f9a74f345a9f94a7467351e9bebe234a9dc56652804baf4",
+      "label_sha256": "0154e8b9e803e671b1fc30453d52acd1271141117fe88bbbe3ddf834071bab77",
+      "objects_per_class": [
+        2,
+        1,
+        1,
+        3,
+        2,
+        1,
+        2
+      ],
+      "group": "05925"
+    },
+    {
+      "id": "04084",
+      "image_sha256": "14301b9544a899beb3cfd16176e33da64b1f8c393b40d48562af0166f4b34a3c",
+      "label_sha256": "503414a76f3eb5b7b3d823142fdd260895b6c6cb400d66cb330e07ac902d2b61",
+      "objects_per_class": [
+        3,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "group": "04084"
+    },
+    {
+      "id": "06071",
+      "image_sha256": "97c6793c4a7aa833119f919f0a8f46cf94362e58acb0107c00532360634c051c",
+      "label_sha256": "0f574eca9b938cf28079a62c4f5198ce3d3fc92d52e1845c937d0baf2b03aad5",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "group": "06071"
+    },
+    {
+      "id": "07181",
+      "image_sha256": "9c50c10e2681163e8e024da3323a781ebea91416c716353f538045cf77f131c8",
+      "label_sha256": "151b722e0c78aa37b101c2da7b3552807fb6a121b9ccd01b36c3affc36286e92",
+      "objects_per_class": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "group": "07181"
+    },
+    {
+      "id": "08277",
+      "image_sha256": "a861253d6e5fbe72a7cbe0993e36eb5f0edab0b56fcbb3da0e58304f45b95c6b",
+      "label_sha256": "00c70e6d1c7812abf469c2796483ffc9f9f2e8e7b8c5b9be7cfc15917e4a1c49",
+      "objects_per_class": [
+        2,
+        0,
+        2,
+        1,
+        1,
+        1,
+        3
+      ],
+      "group": "08277"
+    },
+    {
+      "id": "07932",
+      "image_sha256": "d593aa3934201c40829c56cd282905912e6fac9f8f048af25ad961c732353100",
+      "label_sha256": "bee99c958cdce143cd642cba67dfd3b08d237884aad75ba9957581dd24a482f5",
+      "objects_per_class": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "group": "07932"
+    },
+    {
+      "id": "01357",
+      "image_sha256": "6f8f0a5a0b6c5415ec50e5de4d69b72d298cde4007382087ea0f3259dd99308f",
+      "label_sha256": "a13adfb5e196833bc68a93c5f99d12a6facd1145fc482f98a95767007ae8f393",
+      "objects_per_class": [
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "group": "01357"
+    },
+    {
+      "id": "00862",
+      "image_sha256": "a5b266f5b1d70ecc31bfd5d7c268c4d6084ad193ca8a8dcf2dbfe426f8f27f94",
+      "label_sha256": "8fa4d0c43d620bb3b6923ab8d85093d88d19b4f21d424fa96860f3ad413987a4",
+      "objects_per_class": [
+        1,
+        1,
+        0,
+        1,
+        2,
+        1,
+        3
+      ],
+      "group": "00862"
+    },
+    {
+      "id": "05774",
+      "image_sha256": "89bfb8966fd4e90b00a1b3a796704205db384333694eb6d1872266b3e66b809b",
+      "label_sha256": "6bd10249e412a31cfeb833f945c8543bbab303c8b3ccc476891751453f93f59c",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "group": "05774"
+    },
+    {
+      "id": "04623",
+      "image_sha256": "312508a12d25749872ca2b74e9b255ec89009c485389a223c71fdd5bbd702879",
+      "label_sha256": "2d7ad09acebe66cdcbd8276f63d9023957f90f574ca7dca9375c621c72613389",
+      "objects_per_class": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "group": "04623"
+    },
+    {
+      "id": "06110",
+      "image_sha256": "955204d0f89dd7d480995f5a12ad2c40ebd0b8332c3686cb02924ed3b6da09f4",
+      "label_sha256": "f0fb795c31ddb8650a92cc5dcf792899de9fd804349733711a3fd4c9472c7780",
+      "objects_per_class": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "group": "06110"
+    },
+    {
+      "id": "09913",
+      "image_sha256": "df2d3e60db311722953c0556be5d106330824668f577d4524b4e7ecd135c8496",
+      "label_sha256": "e10c7aa1bc58d06b783dab55b2dac7cd6645f460dfff9e6b206598b2bc227ccf",
+      "objects_per_class": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "group": "09913"
+    },
+    {
+      "id": "05093",
+      "image_sha256": "0144826be772e85bc1813cf61cb910a5c9883691f259bf88d32343749aa94e5e",
+      "label_sha256": "849784aa45e6a41e4bb45c1291277d5c126d873fef5734879b5a8996139441c0",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "group": "05093"
+    },
+    {
+      "id": "01007",
+      "image_sha256": "fff6939f986b1aca098ed0b08ef6296f11b5ac041a57fe807344338b97913952",
+      "label_sha256": "87a8b6633e754c82413824a2e482a1adf70a0ad36737bee61cc9e8a94a3a8991",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "group": "01007"
+    },
+    {
+      "id": "02479",
+      "image_sha256": "08e1987a3990e7401d9467bac8c3cae00641d968d88ed8116a81a056dbe92447",
+      "label_sha256": "de42b56d4fba12693632328c7078ede1caaf0c8d70d907f98595f7ea82d0432b",
+      "objects_per_class": [
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "group": "02479"
+    },
+    {
+      "id": "07535",
+      "image_sha256": "b63751a2969a4d93550c088ca55a1b00d3661aa40e4577bf9c1d43eb5a518cb0",
+      "label_sha256": "7bf5516ca4cfac58e527a1f3362ba8d0fb74c3f2de45f328cae9d391d5642ffa",
+      "objects_per_class": [
+        2,
+        0,
+        2,
+        2,
+        2,
+        1,
+        2
+      ],
+      "group": "07535"
+    },
+    {
+      "id": "09273",
+      "image_sha256": "19ebdf06c1ea4f0ae4fdcb08b738841142c0b02c0176c1bbc7945e45d4fc34f4",
+      "label_sha256": "aabb70bce01eccdc579c1ad5b76bda6f8fadb05fcfef751d83fc66be3a15ebd5",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "group": "09273"
+    },
+    {
+      "id": "06059",
+      "image_sha256": "f40d38ff0f6993aad81df4b531e4806341fe7e442f7390f629e2ff9692d7241a",
+      "label_sha256": "c54b322045a9e110c24225c5ed2758df9ccbd07dda1e3edb83d0e627a55165e5",
+      "objects_per_class": [
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "group": "06059"
+    },
+    {
+      "id": "05411",
+      "image_sha256": "8a472de69d125065eb7f04b1ecceaab0ec12cf6de1ba454348bac1d51b9a7492",
+      "label_sha256": "fb77260b41cf4e9ed56678afa4e2fd5d9b3d7d9a0e0b6d83bc347d8910c1a564",
+      "objects_per_class": [
+        1,
+        1,
+        3,
+        1,
+        1,
+        1,
+        0
+      ],
+      "group": "05411"
+    },
+    {
+      "id": "00533",
+      "image_sha256": "cfc7cf049bd0187b9a4ca7f9476a39e2e60d9bbdddd2fb1671df647fe27d4039",
+      "label_sha256": "d2a4496c77fd52424786bab398a8acb860e3ab309281725b9e18f709a7527b95",
+      "objects_per_class": [
+        2,
+        2,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "group": "00533"
+    },
+    {
+      "id": "05336",
+      "image_sha256": "42dd00d31173e37fcbdf2c60c968b861677c785bdf64d05cfea666dc1f80e40a",
+      "label_sha256": "e43f98e69d1e9a9a17de9d7f5f917dd0456e7c88f6be9b34950dfb2ada127d7f",
+      "objects_per_class": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "group": "05336"
+    },
+    {
+      "id": "08384",
+      "image_sha256": "c0cb6cdbb4f37e40f63eff4cac7f1d55d722d09c8b80c8cd721aa5d7b019223d",
+      "label_sha256": "1680dd380995837f02efbc8edf767087c8b245dfaafd838c35e9992749c6e7e9",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "group": "08384"
+    },
+    {
+      "id": "06987",
+      "image_sha256": "3dde9259ac4c23d9584757b08ed82b2c22f9d6fc0f812d629eace5d5263a1b5a",
+      "label_sha256": "b83329a5b27acc8c0560601c5d6ee3a24365123a7a01dca3f2bc0d9256f3f50c",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "group": "06987"
+    },
+    {
+      "id": "02555",
+      "image_sha256": "047a7d2d0eb9162b597137a132602d2c3c9d30affd9f2bdf42c563a0657fe976",
+      "label_sha256": "bbbeca4a4bf2f5cb7ae078bc2dfc10a4ca66c1ce01726b8e76cd3489736a3a88",
+      "objects_per_class": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "group": "02555"
+    },
+    {
+      "id": "07213",
+      "image_sha256": "fa2fea946b9f0537f89757abec79e0a10ec9f986a6cd15764205ba735932564d",
+      "label_sha256": "f4be5f94c2c1fca2ac29246e99451e9fa9755a5dc53aa3589fa76df7954adf8c",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "group": "07213"
+    },
+    {
+      "id": "08360",
+      "image_sha256": "484b90f1cc4e963e634403f91addbbf24fb33a4bd8c48581634acb0456a21610",
+      "label_sha256": "70094060039d03d8bb79c9e702a8e274ff5d09a0186ef47766bccceb545ccd71",
+      "objects_per_class": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "group": "08360"
+    },
+    {
+      "id": "01895",
+      "image_sha256": "4854c4eea24a63a09b3bd4ae4ec2a1628a41b744af19668434c7a44efaaa6241",
+      "label_sha256": "e700270109d6b02bc20b07af4d9f59d9ea156ab6e85551b0fd56173249421b43",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      "group": "01895"
+    },
+    {
+      "id": "02795",
+      "image_sha256": "095db506bcdd70f7c6a8b172f19da5eb89dffebeb2fab574fe199f194b36258a",
+      "label_sha256": "3c33ec1318f35db7c11a15d0be882fca64c5dc1d96dbbadb07d53379a8681bc3",
+      "objects_per_class": [
+        1,
+        1,
+        2,
+        0,
+        1,
+        0,
+        2
+      ],
+      "group": "02795"
+    },
+    {
+      "id": "09541",
+      "image_sha256": "db7acd885dabb60b2265856f322d208ed22495f3ae8b07db0cc38aee1dcc670e",
+      "label_sha256": "d84fbe7e641bca4df430d5a7676ce83f039c021d6b2772ff4d34f0306933ad19",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "group": "09541"
+    },
+    {
+      "id": "01617",
+      "image_sha256": "1d6fe0d1ad2a609ae7f615b331d71de93595535cda34cc749c2b8f62e58634c8",
+      "label_sha256": "3d4fe5f1013b193a500d59e581d6b0d732fca638748a65db8012e841036040cb",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "group": "01617"
+    },
+    {
+      "id": "07913",
+      "image_sha256": "b105c9863fd050368243c95fd3880b6beb08db90c058f0eaa93bda39fa66370c",
+      "label_sha256": "2d580564a8362c18ab439cd2850143391d7f19107a8de36ee7a6875f981f3cce",
+      "objects_per_class": [
+        3,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2
+      ],
+      "group": "07913"
+    },
+    {
+      "id": "04055",
+      "image_sha256": "375eb5f0c09becd7037ed29210f4070660e28c107e1aff825e0656c44dc8343d",
+      "label_sha256": "30b92c0eb53ba58bc428a88b0df2a9ce99ab684f4d21a116f9ed83bc2ac54192",
+      "objects_per_class": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "group": "04055"
+    },
+    {
+      "id": "09432",
+      "image_sha256": "6d7613e8c6c919ff8331bb3b3a93ff102d7b0ba2d2b983c5f28047fdd23ab4b5",
+      "label_sha256": "9d3970d5642c4e76acaae6e853320b9a1ec3d4da640bcbccf4eb5c0ae8f47d08",
+      "objects_per_class": [
+        1,
+        1,
+        0,
+        2,
+        1,
+        1,
+        0
+      ],
+      "group": "09432"
+    },
+    {
+      "id": "01950",
+      "image_sha256": "2abf212d14102fd591b35b9db7329861f3d5d43296d582c4d42ffcd52964332c",
+      "label_sha256": "0662b83ece5993799751473a817f81a6927833508e25dad2b628a1f5db249ae4",
+      "objects_per_class": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "group": "01950"
+    },
+    {
+      "id": "05449",
+      "image_sha256": "d6e69ae91607ee6eec34dfcae94dcbdfa983584f2976c669126e2bdc3dda8e6d",
+      "label_sha256": "3ac53c6c3c96f8b15ff22248e600136c5712bcf2991ca8f437c676d68b259944",
+      "objects_per_class": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "group": "05449"
+    },
+    {
+      "id": "01817",
+      "image_sha256": "7ac81a95f96793efa274890bd3d803738a91aee84bd049ee32a11f99cfe588ed",
+      "label_sha256": "5aec631a37f30e96748e7c308c5beafa82c0eb7ca5a5beaca6117ef79a92f75d",
+      "objects_per_class": [
+        1,
+        1,
+        0,
+        0,
+        2,
+        0,
+        1
+      ],
+      "group": "01817"
+    },
+    {
+      "id": "04158",
+      "image_sha256": "f3999450b24310418c8499172031472cc35d11f715bcd9efc808ddc4d0c423b5",
+      "label_sha256": "8c14e1793a9ee6d6f587c2cb3653315166658f54124f23d374ece4ca8ec22010",
+      "objects_per_class": [
+        1,
+        0,
+        0,
+        0,
+        2,
+        2,
+        1
+      ],
+      "group": "04158"
+    },
+    {
+      "id": "03305",
+      "image_sha256": "75cd239e9e980ae3ab0804bcc96235bda354b6cec8dc98ba54ac91eee9ee9b34",
+      "label_sha256": "98afef2ed1b4ce7c79ee798cc1e8a81f131890a3d49b7cad580fbf0588fa91e1",
+      "objects_per_class": [
+        2,
+        1,
+        1,
+        2,
+        1,
+        2,
+        2
+      ],
+      "group": "03305"
+    },
+    {
+      "id": "08799",
+      "image_sha256": "8b085a8a25266979a56ffaed5a34e11c4968fc5c94051ea055c139fbcc86f3dc",
+      "label_sha256": "c639070e5a248d7517172aa88e04a8bd2bb56a840dfac47c167283b205e17eb8",
+      "objects_per_class": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "group": "08799"
+    },
+    {
+      "id": "04532",
+      "image_sha256": "8363d838f9dcee9160b6a6b62a5cf51bf56ca5ee959ed15f900ec0df10d1d3e8",
+      "label_sha256": "978b49758024bdcf495df1ae178e82c38aafdb9341e22a03356490f4ac1e37ca",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        2,
+        0
+      ],
+      "group": "04532"
+    },
+    {
+      "id": "04194",
+      "image_sha256": "63a742929fc6fe8abeb1a995f8dc4da130b3776881125c488327e2684bc99cde",
+      "label_sha256": "cae43c295bf3bf83d9710e714b4eb2ef5f6d528d99bfbd00a45309a1181d6d1a",
+      "objects_per_class": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        1
+      ],
+      "group": "04194"
+    },
+    {
+      "id": "00227",
+      "image_sha256": "2dea36de8b83317f04764e718920a6a99ff3180f9a34f663b6ebbdff48b9f5ff",
+      "label_sha256": "3480bc7573d609f6cdb2da20b35a4ce5e58572b05a0620efef822ae6ad291900",
+      "objects_per_class": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "group": "00227"
+    },
+    {
+      "id": "02186",
+      "image_sha256": "762fc13589f129c4831d5fffca8b4d1f05499fd4b82ff7e020234cf756641994",
+      "label_sha256": "b8451b6a4fd99d1c0392ebbae4dac5ed456a718b0487ef1d0567435ca52340a7",
+      "objects_per_class": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        2,
+        0
+      ],
+      "group": "02186"
+    },
+    {
+      "id": "00678",
+      "image_sha256": "00790e9f3c91394d03c6a485812c95bd0b00466d45fc5e38c0ac38ca541b1194",
+      "label_sha256": "4b4178bdf45e26a2531306e79c55cb2c84188c3f2ef8a06c5d1cb99388133a3e",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "group": "00678"
+    },
+    {
+      "id": "06119",
+      "image_sha256": "1037d0c507684a5a833bf3d57c1be44b0fb69041d3f0cdecdcd89a2b922a23eb",
+      "label_sha256": "6a68cc6171aae928a387d0250c06b4e7920de23233c6beef1cff2c8cdba2aa37",
+      "objects_per_class": [
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        0
+      ],
+      "group": "06119"
+    },
+    {
+      "id": "07896",
+      "image_sha256": "0974c8d63de52a8eb21b12eda2df8e2958290d490c2e3fa0c4a197c82270a374",
+      "label_sha256": "282514a7976ae04edb3716e3cc66c6e9c659e703ba47424d1d4fdb203dfd9f0c",
+      "objects_per_class": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "group": "07896"
+    },
+    {
+      "id": "03643",
+      "image_sha256": "09664cc797a54354d582b7a8684ffde99f5c7adab8dcf5b614357daf5f1ab53d",
+      "label_sha256": "4bb04d6bef2e2b9f2d1d4432a04531f752862fe9c2e62de6d2c812c5a3f463cb",
+      "objects_per_class": [
+        1,
+        2,
+        2,
+        1,
+        2,
+        1,
+        2
+      ],
+      "group": "03643"
+    },
+    {
+      "id": "08187",
+      "image_sha256": "98bf2dded0503b962c69729ec6b9d7820e9af6457dd6caf3e46d6bf955dedf11",
+      "label_sha256": "572c986eb5951a4554dfc586f799c4ced3ea771dc4d30e7eba7df6966daf4b6e",
+      "objects_per_class": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "group": "08187"
+    },
+    {
+      "id": "03758",
+      "image_sha256": "278ac56a88759657dd320e4f668c334f68ba4471de8c432277ee6c96e52e6eb7",
+      "label_sha256": "b33c8bb75c1ac2ec8e12b2daba398f6f44d9239aba6e03a6f4d341231f9fbf3b",
+      "objects_per_class": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "group": "03758"
+    },
+    {
+      "id": "05274",
+      "image_sha256": "0b354dbb0b966094d6b33dda507b6710183ec24ecd183c7fb5a2d8ed13ebde31",
+      "label_sha256": "f0d2bf54e9c6867398455972f3759fce4d7c312f1c5110423560662a22fdd0b2",
+      "objects_per_class": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "group": "05274"
+    },
+    {
+      "id": "00105",
+      "image_sha256": "84312db03fadb4265366bfff562d2f8deba22e655a2a642d75afbb489c310ee3",
+      "label_sha256": "b7b3866c6c716e92d2744b041de949b4526b4af3c999d24a740145e216d177b4",
+      "objects_per_class": [
+        0,
+        0,
+        2,
+        1,
+        1,
+        1,
+        3
+      ],
+      "group": "00105"
+    },
+    {
+      "id": "02735",
+      "image_sha256": "ac6cb573ddf4fc18b1e59b9139166f1c87f205e474950e60202e7df0a6966bd2",
+      "label_sha256": "16a781eeff7728271a27bc3e82ea105f34d81b0aae5a6656834ab1cdc9e2c429",
+      "objects_per_class": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "group": "02735"
+    },
+    {
+      "id": "04662",
+      "image_sha256": "5bdd1f952f50c3e731c3283ed9e866b0149a9c48349cb9790f0c10761866d591",
+      "label_sha256": "a96ccd92138a5a6cb86eb824abd919b567a32abebd1e7df0e177ca1433cbd588",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "group": "04662"
+    },
+    {
+      "id": "05601",
+      "image_sha256": "e47b78ad3c5d803f2e60b7089f227a3a5f24002da255afa113910d8cca668281",
+      "label_sha256": "c13c345f2cfcdaffffe8195decb7bfed43624a86a6f6e0951e2d690ac7f5a763",
+      "objects_per_class": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        0,
+        3
+      ],
+      "group": "05601"
+    },
+    {
+      "id": "04852",
+      "image_sha256": "a8fb6f8c954e10a100ca575f4e50072f62140bd65b17d3f86694d321a18d5d04",
+      "label_sha256": "8086e49ea30ddf73d5be7accf6bca621443e50479f124fdeb9cc00ca3a223f8d",
+      "objects_per_class": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "group": "04852"
+    },
+    {
+      "id": "03169",
+      "image_sha256": "fe7cb6eb88e40c6842078029c781bda9306e700dfe94051a2e335f11babea1af",
+      "label_sha256": "3af31b1a1fa826f3f1a24c49c2b26c457699f793797134ca7b52bbc662675d64",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        2
+      ],
+      "group": "03169"
+    },
+    {
+      "id": "08565",
+      "image_sha256": "10292598ee8839de257c6ef6748f6d2a0180db57c9392aefd6b293cb3ef272c2",
+      "label_sha256": "bc81187f4b2a083beaedb8d45c80cb70e53f8770b1fda7c67dc91c53743334d1",
+      "objects_per_class": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "group": "08565"
+    },
+    {
+      "id": "05781",
+      "image_sha256": "47c7a0d022cdea3ea958f628c6e7259a1980001774ca68b821e5ae3317e5a838",
+      "label_sha256": "7be1a92ac38d9721873bb3f1f7b8756c22affe8a5ee1662f215e93b73955f631",
+      "objects_per_class": [
+        1,
+        1,
+        0,
+        1,
+        2,
+        1,
+        2
+      ],
+      "group": "05781"
+    },
+    {
+      "id": "03773",
+      "image_sha256": "df372c3f17eb4b7501d7da5b8da6dc93d4033708cfe994f238a7337280ec0429",
+      "label_sha256": "12bbedd389f5bec70dbd1720e3c3f6389d12980b23fa8744407aedc63258e76b",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        0,
+        2,
+        1,
+        2
+      ],
+      "group": "03773"
+    },
+    {
+      "id": "01964",
+      "image_sha256": "3186586b1e65615254e8b79b1cce101cc5bd26e979db23d0afae67581df778ca",
+      "label_sha256": "a3d36dd6f7b87e198ba2121e060c0d90d7159a8699ffc90b7a6bfc4c31b3973c",
+      "objects_per_class": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "group": "01964"
+    },
+    {
+      "id": "00262",
+      "image_sha256": "e7e1f48523e060cd4722615e2fb764ee851bc073a5f4a62b2c40222a4322b6e1",
+      "label_sha256": "c6c9f875147ef5bfb02ac4cb31828029fd66fe7f5ef515a5f1b23170c574182c",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "group": "00262"
+    },
+    {
+      "id": "03214",
+      "image_sha256": "2f2593e59586d9b5872176e621c5f325826b95b965853994385079c6230c4056",
+      "label_sha256": "fddd6dce868b37db94d268fa5e3aca0c3199fa667b1b284e6a47845ee6f03512",
+      "objects_per_class": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "group": "03214"
+    },
+    {
+      "id": "07503",
+      "image_sha256": "4829fd1c6f4c497cee0607e9ddeacac9749b20bde5f585270e172ed84728e3ab",
+      "label_sha256": "e4f6a1d2c9e18865c469a949e75c3ee25ec67a9f9689dc6e7c5f114bcd4c3323",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "group": "07503"
+    },
+    {
+      "id": "02310",
+      "image_sha256": "15a42aa17d5b40e8b6520f50d6abdc788a75d618b3370695c0f3f559eb2ebf9a",
+      "label_sha256": "f3161147f78217455f7ef24c6fce8a120f9cbddd9948891a19fc2d24f955cfb3",
+      "objects_per_class": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "group": "02310"
+    },
+    {
+      "id": "03175",
+      "image_sha256": "30521e58302c82fa2df5e1453954af1cc476664a0615fd7a9b75ba5c7ec45120",
+      "label_sha256": "782922059176bc7fa4e4bdb1945b662b7c9e7168cff9447fcbb678e3dfb9f4e3",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        2,
+        0,
+        1,
+        1
+      ],
+      "group": "03175"
+    },
+    {
+      "id": "03628",
+      "image_sha256": "3e6a15ab41c19b4e3e411b9f20fb948066fc60b6b68bd9224c587f3c382e8751",
+      "label_sha256": "eba6502c76ba0fee86aa392a79da57b31f9ae0f5368e171119bec4f57558e9c7",
+      "objects_per_class": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "group": "03628"
+    },
+    {
+      "id": "03608",
+      "image_sha256": "a22282f9f8b29138da48b6af45dda6054cf9c51a940d102a96b05f8c9e361a24",
+      "label_sha256": "7e7f1ddfdb5e1f1c8a7e415b8af82225b63092eb2a24348cb4164c26463c9446",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        1,
+        5,
+        1,
+        2
+      ],
+      "group": "03608"
+    },
+    {
+      "id": "07245",
+      "image_sha256": "6bcaecce0855d1becf2264a0a5f2ac8d1610fbe337f907d4caa8e9f3388aa3dc",
+      "label_sha256": "f961a41766ab3ab9625520c7fdd823d29719bcd4640024e52e2f52fd3572252e",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      "group": "07245"
+    },
+    {
+      "id": "01533",
+      "image_sha256": "5e86aac2a527350725c2b3e0b2d9989149dbd8ac1f538431027255febf424239",
+      "label_sha256": "9d76221fab3b46a25c01828c32a136f0e5c5bc5ff768756037fbbda790da1092",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      "group": "01533"
+    },
+    {
+      "id": "04120",
+      "image_sha256": "baccc5e5dcad107672f9785d96f97332e3e31fc5f1031b3903f49758a0d165dc",
+      "label_sha256": "bebf6cbafb4d35d1a4370fb655486c9e97e558d612f3c930aec1c7a03af22c51",
+      "objects_per_class": [
+        4,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "group": "04120"
+    },
+    {
+      "id": "09118",
+      "image_sha256": "7f14a94e05566923e6e94b23cbff7be47678c21c755ecc65b4e6822c1c91375c",
+      "label_sha256": "467f2c8098c50d83a505ead0f4f970005d5dbccbe9c434a20d1ef9c242ba015d",
+      "objects_per_class": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "group": "09118"
+    },
+    {
+      "id": "02963",
+      "image_sha256": "eb003afe3062807ff29e1fb05265d66eef2113cdaee822af10654564feedda68",
+      "label_sha256": "e585359bd50919da90fecfc985988c444ed2d530982981539869c28162fc46b5",
+      "objects_per_class": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "group": "02963"
+    },
+    {
+      "id": "01724",
+      "image_sha256": "cf8022f07137bdb11021cce52e4dae71c55f1cd6f12d113037dadf6dc9c473a4",
+      "label_sha256": "0bec2e23f06d3e842d7b638723d341e01a4494e778f7f5d376f02994649906dc",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "group": "01724"
+    },
+    {
+      "id": "02399",
+      "image_sha256": "ca7b296077184ce33b99d5f7ab9c1a1d3163edcf9be3ea46e6973d598e1a0cb8",
+      "label_sha256": "5d96c9d116e9f22ed45dc2877976ee40cb4297b7b1b67c6bfdb012c80e2035d4",
+      "objects_per_class": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "group": "02399"
+    },
+    {
+      "id": "03309",
+      "image_sha256": "d2762f097aa0ed42d9d001c9ce26cb1e64818506d2f9801e00d26ccf4293f166",
+      "label_sha256": "947e2698a19be1debf7a546ec8f15f9d3cc9876c902bfdfffaa0e5b6e1d450c6",
+      "objects_per_class": [
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "group": "03309"
+    },
+    {
+      "id": "09412",
+      "image_sha256": "8d511198ae3e472df5c1ac9a9b106f7d97f9b63614c8748a0b0b67bdedf20f5b",
+      "label_sha256": "8de6a05ddf7bf5e41cda77328d22067b8364c0bfbe13954fa7ceb5adf8c2186e",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "group": "09412"
+    },
+    {
+      "id": "03021",
+      "image_sha256": "0cd761271912cc047438b110e434807db0a4998dd7f57947815cd5aab4da5315",
+      "label_sha256": "e62cb6d4b90de964b1b3da044b4fc6d872109ae82cfb3f609f0303b80ae452dd",
+      "objects_per_class": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "group": "03021"
+    },
+    {
+      "id": "05399",
+      "image_sha256": "ce4e3d9c9e0f5e1008f33f21f5a3930dab5d7a360336859eadeeafd68c0b7420",
+      "label_sha256": "b06919e3f335dfa092749d0c3261747b7b1c12324ca2631b93e575f9453fdb11",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1
+      ],
+      "group": "05399"
+    },
+    {
+      "id": "02068",
+      "image_sha256": "059bba48feab6b402b8e0bee7f7f616ea7190457de6bffc25ff99ce4bd960248",
+      "label_sha256": "4734bbe17474bc2d3aaa6b5745ea25560125b7a9224aea7a790cdda3be614689",
+      "objects_per_class": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        1,
+        1
+      ],
+      "group": "02068"
+    },
+    {
+      "id": "04510",
+      "image_sha256": "fa86f3d4bff00b64f000d5f0e2b97518c424b6f3b93e6bd2048a4e6a3ca3a31e",
+      "label_sha256": "bb8219c098cfb5bd95ef15b7d6dcd2b8a7032c64150b73a5581619bea068fee2",
+      "objects_per_class": [
+        2,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "group": "04510"
+    },
+    {
+      "id": "05139",
+      "image_sha256": "30c62268060440fa298971f0e84c04fa42daa7f970873b4feedc3a1dc5b52831",
+      "label_sha256": "c1fe323036b7aecb52f88a5a3e29d90b017a836b2c5ac54c29bb155483c8c8bd",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        2,
+        0,
+        0,
+        0
+      ],
+      "group": "05139"
+    },
+    {
+      "id": "07731",
+      "image_sha256": "18811c8b5e4c8577e02ea85e34171b6430a55fb1565fc06230fd1f58e2808d0b",
+      "label_sha256": "8d5d84b332e3eec0747ebd571ed3f9d5c0bcb76863b5ffa7e47be0c913c18eb0",
+      "objects_per_class": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "group": "07731"
+    },
+    {
+      "id": "03409",
+      "image_sha256": "e8e9ba580cf0a264ee067879fadc0748a9f6c3c4cf5fa61179c13054e39c88e4",
+      "label_sha256": "96c797a7d82959570122b1ad8a13e63b4d22ee7004f0c2e8b7fc86792d673e65",
+      "objects_per_class": [
+        2,
+        1,
+        1,
+        1,
+        0,
+        1,
+        2
+      ],
+      "group": "03409"
+    },
+    {
+      "id": "06194",
+      "image_sha256": "0b3eabc40bb4467626a476ca19ccbfcac9d5a30c90cc45f94de068e05a55e2f5",
+      "label_sha256": "5a5db80b7f546f1f770c21380c4b927289ec2810fc3bae5aae9c30659a088034",
+      "objects_per_class": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "group": "06194"
+    },
+    {
+      "id": "08590",
+      "image_sha256": "05212e88b1e864dcef6c4c5439f95d1fcd5ae99c3ba5cfd07306eb5ec5765fde",
+      "label_sha256": "3adf680e46c4a54b45e35191d73639da5f76cbf4246c98d0030a3833f6af7709",
+      "objects_per_class": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "group": "08590"
+    },
+    {
+      "id": "08304",
+      "image_sha256": "688d57276e4d5632d0c7d37a317feb3f74fc8b55e6b88a68a5bfd0d36b7fe46f",
+      "label_sha256": "1abc989a1f6f2905e935231566598f05ab6e31191077d4e9b77c03067048b960",
+      "objects_per_class": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0
+      ],
+      "group": "08304"
+    },
+    {
+      "id": "07684",
+      "image_sha256": "43276db02716b3a4a9ea2d8874ac38f0e2e7eff744e4a125fd127a910c4d23c7",
+      "label_sha256": "6aa7e691311fd85592b5069fafadfa5f50d365fa13741d629a474b049d7d9dff",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "group": "07684"
+    },
+    {
+      "id": "00486",
+      "image_sha256": "4bf68de2624dd92f98020ea82118c2611b0c06afb003e9635d9c5765a0f0f3ac",
+      "label_sha256": "ab5245ee0bf709f33d2115a4b4f5c21db6fdb21876094d3f84ee2d07d19038b4",
+      "objects_per_class": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "group": "00486"
+    },
+    {
+      "id": "07878",
+      "image_sha256": "0eb689b8ef129f7c98b2fbc4cf01063f31bbaff93590ecf2232ab3a648d65109",
+      "label_sha256": "e7b8d995c1fb85ee2b0474ff85bf0d59cf4dc4357ab2d28742b4ad81786f1d82",
+      "objects_per_class": [
+        1,
+        4,
+        1,
+        0,
+        2,
+        3,
+        1
+      ],
+      "group": "07878"
+    },
+    {
+      "id": "06760",
+      "image_sha256": "f9a4cc4aa1fd9aef5f3cf7d223c0b0fbe6ff4e73f3fae753d7025eac34cec913",
+      "label_sha256": "27329818aa744df0de1e6040da7945f6b28779669cb1d3305252a2b719b3bf84",
+      "objects_per_class": [
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "group": "06760"
+    },
+    {
+      "id": "03582",
+      "image_sha256": "4512eda8666454c95db28db54769618fc6537739bec18bf96096a22a77a638c9",
+      "label_sha256": "e0baed1ba440fc7c93a44cca80c3015eebbff73a08ec82138b358c16779684e2",
+      "objects_per_class": [
+        1,
+        2,
+        1,
+        2,
+        0,
+        3,
+        1
+      ],
+      "group": "03582"
+    },
+    {
+      "id": "08620",
+      "image_sha256": "ddf914702970d3d1a81fc3ab7a1c5fd51a9b656f06c20aab6622b08ba3c0ba36",
+      "label_sha256": "fbbb20e1d6c645fb59cdc385935b44678918c2e2a0482794f1e57a829ef715eb",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "group": "08620"
+    },
+    {
+      "id": "09872",
+      "image_sha256": "9b3c050f735df86be4a63588e67d52bced0ef4f49a1065f2b06c936495d3d760",
+      "label_sha256": "96a7d2a9dd9a420ec511d1b5df7bdae98a9dd347a61bd85affdc40af49eaae6a",
+      "objects_per_class": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "group": "09872"
+    },
+    {
+      "id": "05673",
+      "image_sha256": "8c9ff773b3c39d77f60eaa86370f46092005be39e7c38b51e60e622b91f8d9e1",
+      "label_sha256": "234c5175092edfdec8cbd7b8a510976ea4ebf1fb0ce515bc0a26726235eb9213",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        2,
+        0,
+        1,
+        1
+      ],
+      "group": "05673"
+    },
+    {
+      "id": "03687",
+      "image_sha256": "dcfe5fc99896a914c1edf67a6bb925ed4ce21335552d6102d53bc6529d863bbd",
+      "label_sha256": "01c02cd6fc4da7eea0de36c80899bd3c3cecf78145653d0ff096288c98c2b7ce",
+      "objects_per_class": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "group": "03687"
+    },
+    {
+      "id": "01654",
+      "image_sha256": "a6be5546f1391e987c2ccea04f0cd3d1ea850b5dca4db91c6503c918c1a8ead2",
+      "label_sha256": "9358a582a9968557b8f0af6ed7c99acaa993cba2e16b173aed1807701ba41ec6",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "group": "01654"
+    },
+    {
+      "id": "06995",
+      "image_sha256": "ab3a0d4923172204990044acd025fa1da179ad4a1faa23c80e2662f92d8062bd",
+      "label_sha256": "1147b3acd09e93b3cec63a2922f1030ce48b32829aadf63f327c500d55c57432",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2
+      ],
+      "group": "06995"
+    },
+    {
+      "id": "04201",
+      "image_sha256": "3f36bf2d05713307fd5d1e2c0b706f3a474df9a003ea519ce8658c1ae36a62a8",
+      "label_sha256": "2d81aab93032e2ad6b8a1d51c4feaf40afafe841267718716b594cb148a1fb3a",
+      "objects_per_class": [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "group": "04201"
+    },
+    {
+      "id": "04972",
+      "image_sha256": "93b9ff795d4467292fc327a95e0b16f8442adeb7a406ff1a403acb8f0af9e64e",
+      "label_sha256": "fa0c1fea7463be3514970c80283b37d67f8d69683b731f448b6188128cb95808",
+      "objects_per_class": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        2
+      ],
+      "group": "04972"
+    },
+    {
+      "id": "03651",
+      "image_sha256": "9cd14126cc057528d884615010eed638f2f74b5458d9b65d0fe2d73dd6482385",
+      "label_sha256": "47350bc1b7c8a4aa360a42902ccfbda0819dba3c0072a4da4e1915e1a4023111",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "group": "03651"
+    },
+    {
+      "id": "09720",
+      "image_sha256": "4f9e0138ef07a4660e2150e8bbd1681e719a2a75618a7ed7d1a7318581b1cf5f",
+      "label_sha256": "e4a83282915b172d2d374e30296775043b45d8fe824a6cbff39e5bee3bacf8a7",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "group": "09720"
+    },
+    {
+      "id": "00922",
+      "image_sha256": "041c7f8886e4d9ae937c351ea970a3d3b210299ee0b52ee9acf11fe7fee81029",
+      "label_sha256": "b176e8a74c9f47e024e925089f506cbeab20dc416ad8d88506384dcb906b501e",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "group": "00922"
+    },
+    {
+      "id": "07492",
+      "image_sha256": "1f59ce83e9ea5376e06badb8561d6da3d579e9d5ca7e91d524c8d81a56f67801",
+      "label_sha256": "aee2d367a475c2d6e8f2b11a008ca7e349d8dcd3e4a613159e092595fb383cf5",
+      "objects_per_class": [
+        1,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "group": "07492"
+    },
+    {
+      "id": "09783",
+      "image_sha256": "6b922413b27cd626b72c361753c11b544cf94b87fae2c47c8f716b06802aa48e",
+      "label_sha256": "0f85b0d99231b681ce8d156af590d8e1b497b6a3cdf6f0f7303ac8f5dcd5c506",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      "group": "09783"
+    },
+    {
+      "id": "07485",
+      "image_sha256": "8ec259b84fb7d89fe852e691cc996a8baa6cab4e9552a8882f940c6ad4180a22",
+      "label_sha256": "cb62c4e3c49fd3a0ad5e010d5525e48c958f6970df68c5638ceaa1ce81c25513",
+      "objects_per_class": [
+        1,
+        2,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "group": "07485"
+    },
+    {
+      "id": "02843",
+      "image_sha256": "1ed3c9250af66a05683f9acf48d2d730e7dd7918bc0aadad59bbe4d52224ca18",
+      "label_sha256": "240e2b21d0dc01996160450b48750ce925c98abfde3bae729c023894f2ba13f4",
+      "objects_per_class": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "group": "02843"
+    },
+    {
+      "id": "02233",
+      "image_sha256": "99b6b895333cdced61f6d9076a484e76ce84c56dfaae33c13e774c000765613c",
+      "label_sha256": "449e2d6d14367d486a48085f29d5bcc8ba2de88e98f8b8517721992bbbad67b3",
+      "objects_per_class": [
+        2,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "group": "02233"
+    },
+    {
+      "id": "05771",
+      "image_sha256": "5629a3bf0e22953ea593e0546c8828455d36ebb7d9072b6484e93d68ebb99716",
+      "label_sha256": "154d2d8958786d4d81a05c9908c94cc9b17955b62a6f3269100e262c8a81a0b0",
+      "objects_per_class": [
+        0,
+        2,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "group": "05771"
+    },
+    {
+      "id": "04180",
+      "image_sha256": "b05ffd48188ee80ae493c306a1952ddee73ac9f84f23bb4e1eae0a2921213b29",
+      "label_sha256": "5a99e848e9b3fa385d0937c9085335f5ea4d100ccfc920dddf71d5eaaafec92f",
+      "objects_per_class": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "group": "04180"
+    },
+    {
+      "id": "00893",
+      "image_sha256": "5eab8d62fe8a33117506cd7d6194e7cb0967293fd2bc0fbc969b13a202ce1b2f",
+      "label_sha256": "c44473937f4a1286b1de191ce754ff3f277a6fd0b36b9b1ca6d80d8361b08c1b",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        2,
+        1
+      ],
+      "group": "00893"
+    },
+    {
+      "id": "08988",
+      "image_sha256": "bf7dcab69e78501f562569ada7ad8380ef16ecde9762ffe8516f722f23b357f3",
+      "label_sha256": "c1c5b8d7dad3903a7f8db80cd8e3a9abac0c608502317ff6cd74738e268b07cd",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "group": "08988"
+    },
+    {
+      "id": "02489",
+      "image_sha256": "6f1262fd248e9c3d1f83a094a40f76eebb524f65442c397e71890bedffc1307a",
+      "label_sha256": "8b826325b2c2773b62a0fe215bc654e0831f95abb12b559d3d055b9418bd0904",
+      "objects_per_class": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "group": "02489"
+    },
+    {
+      "id": "00394",
+      "image_sha256": "13ea3cad196f9dde98c40998f550219ab1f679ef4d6f2ba84a3a7ffc76bcc466",
+      "label_sha256": "e9e1a8326a58815861d1a1cd23792f6c03e1c5c7b7655ac91056082fdc058b72",
+      "objects_per_class": [
+        0,
+        2,
+        0,
+        1,
+        1,
+        2,
+        1
+      ],
+      "group": "00394"
+    },
+    {
+      "id": "01069",
+      "image_sha256": "9616233c0984365d3fb353a4f38c263bc2efbf00f740a0ed679634caa25db886",
+      "label_sha256": "41daa32f8c3db913f83e2ae80d885e9b0d3a74a0b83fffc915cba00fbc1d24d0",
+      "objects_per_class": [
+        0,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2
+      ],
+      "group": "01069"
+    },
+    {
+      "id": "01558",
+      "image_sha256": "fd276258641d001943c0b63fca14f72c209c610a96b94cce7d0033f6026421af",
+      "label_sha256": "26a3791a56ccd909cc46952a37a1c454715b8bf7675aa15b92ce047d974f1f0d",
+      "objects_per_class": [
+        0,
+        0,
+        2,
+        1,
+        1,
+        0,
+        0
+      ],
+      "group": "01558"
+    },
+    {
+      "id": "09046",
+      "image_sha256": "35119c1a7576481f3d88917fd18e07b44d4e12d4b224dd30448a66435a63a409",
+      "label_sha256": "c704f2e75634535960ab1a229b76ef9653fdd2028432ff0f40cfbe21f1481320",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2
+      ],
+      "group": "09046"
+    },
+    {
+      "id": "08189",
+      "image_sha256": "94e93d85124d0b727aeecdbe81b065ef401bc403fcd516a6bc4e6b5a29a60f03",
+      "label_sha256": "6979068ecd02bc9f03d3d6fba1772731538ced6aa577a1b9be4343f11bdb488d",
+      "objects_per_class": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "group": "08189"
+    },
+    {
+      "id": "06859",
+      "image_sha256": "8c6a3065d73394c909229a3776a48afe6a52c12529e307e6c3b615f069becd7a",
+      "label_sha256": "85f05cf4a8e075e12649269abd784c2d236a01cccf855b2a3b64bcfbb6e1e8bb",
+      "objects_per_class": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "group": "06859"
+    },
+    {
+      "id": "01888",
+      "image_sha256": "808e3986432275b143517a3d80d5a6668de03ce4a3660b6707be803a9cc610ba",
+      "label_sha256": "efaa3aed67c35660fd9c5d942afc1eb7ceb64f0f055238f7d172131fab6c69f3",
+      "objects_per_class": [
+        2,
+        2,
+        1,
+        1,
+        2,
+        2,
+        1
+      ],
+      "group": "01888"
+    },
+    {
+      "id": "02312",
+      "image_sha256": "f6e9da90c60178b199df0a69dc140dae1c33a2ee20898027850e193374543287",
+      "label_sha256": "f2c468f4b29a42f0ffeb6f351e1db24e3b55bba475fdecd99a7845aae65e17d2",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "group": "02312"
+    },
+    {
+      "id": "00212",
+      "image_sha256": "33329105c0098de2be0b9a6c5962be466357069bc0ffc979e917ae60a30e892c",
+      "label_sha256": "9844640fd553f513019631438dcb4ee09ada2febb0d98f5d5dd6c95df20d8800",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "group": "00212"
+    },
+    {
+      "id": "01405",
+      "image_sha256": "4c49a8863ffa2ec45ac01cd7451c5052046bc44fa983358b8ab787fbd9372e2a",
+      "label_sha256": "e95b18177bbd22ba875020d336e4be7cf6f7cabc90a804ea9083a28a5ef3fa69",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "group": "01405"
+    },
+    {
+      "id": "00339",
+      "image_sha256": "6de1d08959694243dcfa372714ad46b4b8797ef6ac50449c386afa75c8735f60",
+      "label_sha256": "9d7f5eafedb59dce749b0142c65463483ed6c8fe4d4907860896ef629c2eae8e",
+      "objects_per_class": [
+        2,
+        2,
+        1,
+        1,
+        2,
+        0,
+        1
+      ],
+      "group": "00339"
+    },
+    {
+      "id": "04175",
+      "image_sha256": "e1acdc46afb40217bfd5672ac78ce1dd886eb84eb49f7378a257e25ba72c9dc4",
+      "label_sha256": "0f2b5c9923dbd7bca2e32bbec012332d665bd48add3e52b86393956df9522e78",
+      "objects_per_class": [
+        0,
+        2,
+        1,
+        2,
+        1,
+        0,
+        3
+      ],
+      "group": "04175"
+    },
+    {
+      "id": "07930",
+      "image_sha256": "16ad92139c2b94e5b1bb39186252f6dc490e6e9858ab070778063537c5c67235",
+      "label_sha256": "ea3071909aa76aea168c3cecf5ded87510471392df1d16812a79b4e26eb17523",
+      "objects_per_class": [
+        2,
+        1,
+        2,
+        1,
+        1,
+        0,
+        1
+      ],
+      "group": "07930"
+    },
+    {
+      "id": "07938",
+      "image_sha256": "1b0b110aeeb8a88836c50d5b92353ddd30036ec77ef05bcfafb6c110d167f165",
+      "label_sha256": "3dc1603539a31f1a36f2e77bd4e7f9ed36da1879dc48c0fff2162aee71384d58",
+      "objects_per_class": [
+        1,
+        2,
+        3,
+        2,
+        1,
+        1,
+        1
+      ],
+      "group": "07938"
+    },
+    {
+      "id": "06459",
+      "image_sha256": "dcef596e96658f71245002a2c5ced1a07cc41b7a73ed2bd7fb2078bfbfe48c82",
+      "label_sha256": "e1103387f92b32096b334fe43a4c45971e4f5c447306d040fe78b8d6059a820d",
+      "objects_per_class": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "group": "06459"
+    },
+    {
+      "id": "08921",
+      "image_sha256": "1a8d564b79b5a5781d9b8a2160ac0083778dfa6717dc89cf3cbecf152998fe92",
+      "label_sha256": "23e7b698979c856510c1b8d5dcb44a8060bb2efe17c053040a97da3453bb2652",
+      "objects_per_class": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "group": "08921"
+    },
+    {
+      "id": "02207",
+      "image_sha256": "98f37223b38e1fa633d644923b8ad1ed5c2c44fd281b86daed89ad04f002bb23",
+      "label_sha256": "6ea89248b8d84c962b05c5f2fa7e208cbfd6862310c5d22341ffc6fd4cbdb324",
+      "objects_per_class": [
+        1,
+        2,
+        2,
+        3,
+        1,
+        0,
+        1
+      ],
+      "group": "02207"
+    },
+    {
+      "id": "02448",
+      "image_sha256": "feab1c8111e1c2c02caa0a0f40aaa275f2a9ac94416b643ddb2e28d80c835f86",
+      "label_sha256": "d796da58435e623e140b0cf0adfb564eb0bc754da7c4930aa4a81405b24ba966",
+      "objects_per_class": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "group": "02448"
+    },
+    {
+      "id": "06982",
+      "image_sha256": "9664136b966b4c924560545bed765d401de2862ed3b824365b3293997cb7a0d3",
+      "label_sha256": "6206f235a828c44193633da0fd10c1f46ddc66bed86f20b1bfd85ff2da14c3dc",
+      "objects_per_class": [
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "group": "06982"
+    },
+    {
+      "id": "06338",
+      "image_sha256": "178a6bfc721dd6a4f162ec46d51be3b6b6d2bcc600a394379a8563d732d6edb5",
+      "label_sha256": "eb1379e149a8e99ce295a06a6ee2010d87404fb6b136ddc29782a60170bcb9ef",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        0,
+        2
+      ],
+      "group": "06338"
+    },
+    {
+      "id": "00534",
+      "image_sha256": "d704d515d7036b0ee353d8fa2b3246a7e4926e3f2c0b73f44317557d40e8f133",
+      "label_sha256": "6f0f934264c9b66624a9d88d5282b115a72a640d777d6b20d1b70ef0b887a768",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "group": "00534"
+    },
+    {
+      "id": "07672",
+      "image_sha256": "0b9ce160f84e05be6675e5f52ca072280ae9336dfeeaf28fc5b6e70136c4b534",
+      "label_sha256": "f6e98cd9106040fb1a9bffbc22c4b117cfe1a341b17896f42196e504ca631183",
+      "objects_per_class": [
+        2,
+        1,
+        3,
+        1,
+        2,
+        0,
+        3
+      ],
+      "group": "07672"
+    },
+    {
+      "id": "02464",
+      "image_sha256": "858c565e8fb00f837c882e022a3fb06299ffa4c3178ae981d13819136f8c1081",
+      "label_sha256": "c3cbf40aa1ccada2916a56f6c376782bae6ec8e7bafd605d5c8096e7dd7ab284",
+      "objects_per_class": [
+        1,
+        0,
+        1,
+        2,
+        1,
+        1,
+        1
+      ],
+      "group": "02464"
+    },
+    {
+      "id": "03849",
+      "image_sha256": "a39eb4aac74dcf07bf9de644a2171f12b7b805f76dc7eefdd110209978726098",
+      "label_sha256": "585ff6213a4f798fa69a6beb812aeb4ba78ac18bccb7a7a7f1cafdf285747c55",
+      "objects_per_class": [
+        1,
+        2,
+        1,
+        1,
+        2,
+        2,
+        0
+      ],
+      "group": "03849"
+    },
+    {
+      "id": "05840",
+      "image_sha256": "0d2a5216bb4059b950ee7586f0971924a4733ce134656b5fae9311b28d32dce1",
+      "label_sha256": "8e1583a41d35d5dd96cbe80758f818d4f2b9fd148f09df4c134409dbf45683be",
+      "objects_per_class": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        1,
+        0
+      ],
+      "group": "05840"
+    },
+    {
+      "id": "06738",
+      "image_sha256": "de048d830540f25d4f81017f5f91b200d408444025334ea041bc08b3d14cc964",
+      "label_sha256": "29fe5340b57ec1a26f6f489238dfaba11fd794dca037a1f52491266094fa4978",
+      "objects_per_class": [
+        1,
+        1,
+        2,
+        1,
+        0,
+        1,
+        1
+      ],
+      "group": "06738"
+    },
+    {
+      "id": "09015",
+      "image_sha256": "e6a304a1092e736878634cd7731760782b97e2c3e2f9967944ad804bd0ebdab6",
+      "label_sha256": "15d61aedd1706c13b2d004653f86236c6497dca064547ec4f631664f535d7a41",
+      "objects_per_class": [
+        2,
+        3,
+        1,
+        2,
+        0,
+        1,
+        1
+      ],
+      "group": "09015"
+    },
+    {
+      "id": "06677",
+      "image_sha256": "2d9989f166e627ce4a761c06c28666ae589065a0cd55b7931026fcd667d97211",
+      "label_sha256": "8716f365234fc1a64a2052ff45abf250f9ded0640ff1f633bb55d185ae8abba9",
+      "objects_per_class": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "group": "06677"
+    },
+    {
+      "id": "00925",
+      "image_sha256": "4883ee5f988994a69dc0a203dc006050339e1316c265fc30400c15087656e8c4",
+      "label_sha256": "1ab679091e8f039546b41433ceebb2a2e89157ba62adcbf528f1888a60bc7147",
+      "objects_per_class": [
+        1,
+        2,
+        1,
+        1,
+        1,
+        0,
+        2
+      ],
+      "group": "00925"
+    },
+    {
+      "id": "07867",
+      "image_sha256": "441b30276b6bca4c5cbd8a8e1640753b7f8255acd1766b98961be008d362ec32",
+      "label_sha256": "77fad113f6b1f9602f81efdd84ca84e6bfa1246bb0c8869ef0d1553e1f70a485",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "group": "07867"
+    },
+    {
+      "id": "03512",
+      "image_sha256": "07e13760acadbec90adffe43b4ddc1bda7569c18e331a36bb7fc58f3c453354a",
+      "label_sha256": "ddcfeba4b1221829bad3e4014c9ce5ab40e87fb78b31b6e01b48b83ae1e1e43c",
+      "objects_per_class": [
+        2,
+        2,
+        1,
+        0,
+        1,
+        4,
+        1
+      ],
+      "group": "03512"
+    },
+    {
+      "id": "09468",
+      "image_sha256": "ca46789ef3e49a3d1df6aec5b37c8c387d0dc6c3e60a3cb957013895668287c1",
+      "label_sha256": "3dfddb130ae3d9baca9f0af7d493d863cf60ef19c71e2ae6787a45014b5fcca3",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "group": "09468"
+    },
+    {
+      "id": "08237",
+      "image_sha256": "81bbc31e4dfcef72260bb84e5cb733084de5a6cdad4661df59767cdc852c734c",
+      "label_sha256": "4f6ad52849dae8cd0696cfae1eaed25883ebbeb8fd971d89c9111bbc6402d6a5",
+      "objects_per_class": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        1
+      ],
+      "group": "08237"
+    },
+    {
+      "id": "00137",
+      "image_sha256": "daf1943706ef23017d60719b9e255f95ec258651e2a90e342e0b24ae00c605da",
+      "label_sha256": "85496cdc4c0969e180562b892b8abae66d5ee003a6e570a792c9627c6f8dd252",
+      "objects_per_class": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "group": "00137"
+    },
+    {
+      "id": "06004",
+      "image_sha256": "a7d3fa72eb6671e452b6337b9c06b4f91c3e8c79368c0195fb96d348d7ffcad5",
+      "label_sha256": "082a5a669294b9086a9f0e49964a7f06d08e696a2c0f2c6bbcd388c9f40479f6",
+      "objects_per_class": [
+        1,
+        1,
+        1,
+        3,
+        2,
+        2,
+        2
+      ],
+      "group": "06004"
+    },
+    {
+      "id": "03035",
+      "image_sha256": "adfa9463a816569c92c42751eab8bcc423a0639687fdbbd15b2c36fb50551a2f",
+      "label_sha256": "24a17b284c9f57aacbe4829e0326a7bec339656aaec996711e302b2aa1987d02",
+      "objects_per_class": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "group": "03035"
+    },
+    {
+      "id": "04772",
+      "image_sha256": "4545b2a7fb95b8879a66d4d1a0c49f408faaee928d859df5a4ae14613c33ea14",
+      "label_sha256": "4cd1c24d8a7c9daee3eab59dce6a79b655b67f610764440df1793dd039a2598e",
+      "objects_per_class": [
+        2,
+        2,
+        2,
+        3,
+        1,
+        0,
+        2
+      ],
+      "group": "04772"
+    }
+  ]
+}

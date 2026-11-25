@@ -1,0 +1,52 @@
+{
+  "tensorflow": "2.19.0",
+  "input_nhwc": [
+    1,
+    96,
+    128,
+    3
+  ],
+  "counts_include_bn_running_statistics": true,
+  "pretraining": "ImageNet backbone only; detection heads random",
+  "models": [
+    {
+      "alpha": 0.35,
+      "source": "~/.keras/models/mobilenet_v2_weights_tf_dim_ordering_tf_kernels_0.35_128_no_top.h5",
+      "sha256": "f555b66d2d4b2d89360b92aee6f36a17278a13596cdf9917620240507c20deef",
+      "backbone_s8_params": 17584,
+      "backbone_s16_params": 91600,
+      "fomo_params": 20952,
+      "bbox_params": 99928
+    },
+    {
+      "alpha": 0.5,
+      "source": "~/.keras/models/mobilenet_v2_weights_tf_dim_ordering_tf_kernels_0.5_128_no_top.h5",
+      "sha256": "5c9415fd2486b2d10cd66a8406449fe72163597c085fba245d6e3107be0a564b",
+      "backbone_s8_params": 23888,
+      "backbone_s16_params": 159664,
+      "fomo_params": 27256,
+      "bbox_params": 168504
+    }
+  ],
+  "fomo_100k": {
+    "alpha": 1.0,
+    "cut": "block_6_expand_relu",
+    "head_channels": 160,
+    "classes_including_background": 8,
+    "params_including_bn": 98088,
+    "input_nhwc": [
+      1,
+      96,
+      128,
+      3
+    ],
+    "output_nhwc": [
+      1,
+      12,
+      16,
+      8
+    ],
+    "weights_sha256": "31150c34687a0e3f78a2bd0a8009ac321b966d10f3b184be4ff34c752f9dbe7f",
+    "status": "ImageNet backbone loaded and graph counted; full training pending GPU owner"
+  }
+}

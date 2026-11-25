@@ -1,0 +1,2 @@
+screen-lr500-neg2 0.0005 2.0
+screen-lr500-neg1 0.0005 1.0

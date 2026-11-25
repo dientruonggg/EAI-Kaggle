@@ -169,3 +169,28 @@ submission.csv
 /artifacts/results/qualifiers/auto_download_status.json
 /experiments/small_detectors/artifacts/
 /experiments/small_detectors/*_artifacts/
+
+# ESP32 lab credentials, local migration records, and agent planning
+/experiments/esp32_access/**/*.key
+/experiments/esp32_access/**/*.pem
+/experiments/esp32_access/**/*.crt
+/experiments/esp32_access/**/*.token
+/experiments/esp32_access/**/credentials.json
+/docs/eai-source-migration.*
+/docs/model-selection-2026-11-21.md
+/docs/superpowers/
+
+# Training caches, per-epoch traces and image fixtures
+/experiments/mobilenet_bbox05/.tf-pythonpath
+/experiments/mobilenet_bbox05/.dev-epoch-*-cpu.json
+/experiments/mobilenet_bbox05/training.json
+/experiments/mobilenet_bbox05/early/
+/experiments/mobilenet_bbox05/plan.md
+/experiments/mobilenet_bbox05/export-*/fixture/
+/experiments/fomo_100k/trained/
+/experiments/fomo_100k/smoke/
+/experiments/fomo_100k/smoke-ref/
+/experiments/fomo_100k/export-*/fixture.*
+/experiments/fomo_200k/results-*/**/progress.json
+/experiments/gpu_lr_sweep/*/HANDOFF*.md
+/experiments/gpu_lr_sweep/*/experiments/

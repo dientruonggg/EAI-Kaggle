@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Camera · EAI Lab · EAI Lab</title>
+  <link rel="stylesheet" href="/camera.css">
+  <script src="/camera.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="eyebrow">EAI Lab / ESP32-S3</div>
+      <h1>Camera trên ESP32</h1>
+      <p>Camera sau trên điện thoại, suy luận qua USB trên bo.</p>
+    </header>
+
+    <div class="controls">
+      <button id="start" type="button">Bắt đầu</button>
+      <button id="stop" type="button" disabled>Dừng</button>
+      <div class="connection">
+        <span id="camera-state" role="status">Camera chưa bật</span>
+        <span id="board-state" role="status">Đang kiểm tra bo</span>
+      </div>
+    </div>
+
+    <div class="model-controls">
+      <label for="model">Mô hình trên ESP32</label>
+      <select id="model" disabled aria-describedby="model-state"><option value="fomo">Đang kiểm tra mô hình…</option></select>
+      <button id="apply-model" type="button" disabled>Đổi mô hình</button>
+      <p id="model-state" role="status">Bật camera để giữ quyền điều khiển. Mỗi lúc chỉ một client dùng ESP32.</p>
+    </div>
+
+    <div class="model-comparison">
+      <table aria-label="So sánh mô hình trên ESP32"><thead><tr><th>Mô hình</th><th>Tham số</th><th>Đầu vào</th><th>ESP gần nhất</th></tr></thead><tbody id="model-stats"></tbody></table>
+      <p>Cùng một camera, đổi từng mô hình để so sánh. ms ESP chỉ tính suy luận; thời gian cả lượt gồm truyền ảnh. Đầu vào khác nhau có thể làm chất lượng và tốc độ khác nhau.</p>
+    </div>
+
+    <div class="panels">
+      <section class="result">
+        <h2>Ảnh đã suy luận</h2>
+        <div class="viewport">
+          <canvas id="result" hidden aria-label="Ảnh đã suy luận và hộp phát hiện"></canvas>
+          <p id="empty">Bật camera để nhận kết quả.</p>
+        </div>
+        <p id="result-state" role="status">Kết quả sẽ xuất hiện ở đây.</p>
+      </section>
+      <section class="preview">
+        <h2>Xem trước</h2>
+        <div class="viewport">
+          <video id="video" autoplay muted playsinline hidden></video>
+          <p id="preview-empty">Camera đang tắt.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

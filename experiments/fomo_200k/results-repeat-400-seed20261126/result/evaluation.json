@@ -1,0 +1,1019 @@
+{
+  "parameters": 196296,
+  "epoch": 13,
+  "candidate_threshold": 0.8,
+  "baseline_threshold": 0.7,
+  "baseline_tuned_threshold": 0.9,
+  "bytes": 280216,
+  "sha256": "b1e37f5d8f6b5be12bd767fdd91fb96b0ac50fa80fa41ec72b75ee0fd5066718",
+  "audit": {
+    "schema": 3,
+    "operators": {
+      "ADD v2": 3,
+      "CONV_2D v3": 15,
+      "DEPTHWISE_CONV_2D v3": 7
+    },
+    "tensor_types": {
+      "INT8": 48,
+      "INT32": 22
+    }
+  },
+  "candidate_dev": {
+    "0.5": {
+      "eai": {
+        "total_mae_per_image": 0.965,
+        "mean_abs_error_per_image_class": 0.3088095238095238,
+        "mean_abs_error_per_image_class_region": 0.11801587301587302,
+        "exact_total_images": 212,
+        "objects_predicted": 3988,
+        "target_objects": 3905,
+        "centroid_matches": 3154,
+        "centroid_precision": 0.7908726178535607,
+        "centroid_recall": 0.8076824583866837,
+        "centroid_f1": 0.7991891549474218,
+        "matched_centroid_mean_distance_input_px": 2.670614407457476,
+        "matched_location_accuracy": 0.9873176918199112,
+        "location_recall_all_ground_truth": 0.7974391805377721,
+        "list_exact_n": 106,
+        "list_exact_match": 0.17666666666666667
+      },
+      "coco_background": {
+        "images": 240,
+        "shared_per_image": 0.10833333333333334,
+        "shared_any": 0.09583333333333334,
+        "all_per_image": 2.2333333333333334,
+        "all_any": 0.6708333333333333,
+        "per_class": [
+          0.004166666666666667,
+          0.016666666666666666,
+          0.016666666666666666,
+          0.05,
+          0.020833333333333332,
+          1.85,
+          0.275
+        ]
+      },
+      "invoke": {
+        "p50_ms": 21.463615994434804,
+        "p95_ms": 23.616842681076378
+      },
+      "reviewed_background": {
+        "images": 69,
+        "shared_per_image": 0.08695652173913043,
+        "shared_any": 0.08695652173913043,
+        "all_per_image": 1.7971014492753623,
+        "all_any": 0.6086956521739131,
+        "per_class": [
+          0.0,
+          0.0,
+          0.014492753623188406,
+          0.07246376811594203,
+          0.0,
+          1.4782608695652173,
+          0.2318840579710145
+        ]
+      }
+    },
+    "0.6": {
+      "eai": {
+        "total_mae_per_image": 0.9933333333333333,
+        "mean_abs_error_per_image_class": 0.29333333333333333,
+        "mean_abs_error_per_image_class_region": 0.11015873015873016,
+        "exact_total_images": 211,
+        "objects_predicted": 3677,
+        "target_objects": 3905,
+        "centroid_matches": 3050,
+        "centroid_precision": 0.8294805548001087,
+        "centroid_recall": 0.7810499359795134,
+        "centroid_f1": 0.8045370614613558,
+        "matched_centroid_mean_distance_input_px": 2.69286919972957,
+        "matched_location_accuracy": 0.9885245901639345,
+        "location_recall_all_ground_truth": 0.7720870678617158,
+        "list_exact_n": 112,
+        "list_exact_match": 0.18666666666666668
+      },
+      "coco_background": {
+        "images": 240,
+        "shared_per_image": 0.0625,
+        "shared_any": 0.058333333333333334,
+        "all_per_image": 1.15,
+        "all_any": 0.48333333333333334,
+        "per_class": [
+          0.0,
+          0.0125,
+          0.008333333333333333,
+          0.025,
+          0.016666666666666666,
+          0.9208333333333333,
+          0.16666666666666666
+        ]
+      },
+      "invoke": {
+        "p50_ms": 21.463615994434804,
+        "p95_ms": 23.616842681076378
+      },
+      "reviewed_background": {
+        "images": 69,
+        "shared_per_image": 0.043478260869565216,
+        "shared_any": 0.043478260869565216,
+        "all_per_image": 0.7971014492753623,
+        "all_any": 0.391304347826087,
+        "per_class": [
+          0.0,
+          0.0,
+          0.014492753623188406,
+          0.028985507246376812,
+          0.0,
+          0.6376811594202898,
+          0.11594202898550725
+        ]
+      }
+    },
+    "0.7": {
+      "eai": {
+        "total_mae_per_image": 1.17,
+        "mean_abs_error_per_image_class": 0.2919047619047619,
+        "mean_abs_error_per_image_class_region": 0.10920634920634921,
+        "exact_total_images": 191,
+        "objects_predicted": 3399,
+        "target_objects": 3905,
+        "centroid_matches": 2935,
+        "centroid_precision": 0.8634892615475139,
+        "centroid_recall": 0.7516005121638925,
+        "centroid_f1": 0.8036692223439211,
+        "matched_centroid_mean_distance_input_px": 2.74146586841248,
+        "matched_location_accuracy": 0.9880749574105622,
+        "location_recall_all_ground_truth": 0.7426376440460948,
+        "list_exact_n": 114,
+        "list_exact_match": 0.19
+      },
+      "coco_background": {
+        "images": 240,
+        "shared_per_image": 0.05,
+        "shared_any": 0.04583333333333333,
+        "all_per_image": 0.4583333333333333,
+        "all_any": 0.2916666666666667,
+        "per_class": [
+          0.0,
+          0.0125,
+          0.008333333333333333,
+          0.016666666666666666,
+          0.0125,
+          0.3125,
+          0.09583333333333334
+        ]
+      },
+      "invoke": {
+        "p50_ms": 21.463615994434804,
+        "p95_ms": 23.616842681076378
+      },
+      "reviewed_background": {
+        "images": 69,
+        "shared_per_image": 0.028985507246376812,
+        "shared_any": 0.028985507246376812,
+        "all_per_image": 0.2898550724637681,
+        "all_any": 0.2028985507246377,
+        "per_class": [
+          0.0,
+          0.0,
+          0.014492753623188406,
+          0.014492753623188406,
+          0.0,
+          0.21739130434782608,
+          0.043478260869565216
+        ]
+      }
+    },
+    "0.8": {
+      "eai": {
+        "total_mae_per_image": 1.525,
+        "mean_abs_error_per_image_class": 0.30452380952380953,
+        "mean_abs_error_per_image_class_region": 0.11214285714285714,
+        "exact_total_images": 152,
+        "objects_predicted": 3074,
+        "target_objects": 3905,
+        "centroid_matches": 2774,
+        "centroid_precision": 0.9024072869225764,
+        "centroid_recall": 0.7103713188220231,
+        "centroid_f1": 0.79495629746382,
+        "matched_centroid_mean_distance_input_px": 2.796021370394446,
+        "matched_location_accuracy": 0.9870223503965393,
+        "location_recall_all_ground_truth": 0.7011523687580026,
+        "list_exact_n": 100,
+        "list_exact_match": 0.16666666666666666
+      },
+      "coco_background": {
+        "images": 240,
+        "shared_per_image": 0.029166666666666667,
+        "shared_any": 0.029166666666666667,
+        "all_per_image": 0.1625,
+        "all_any": 0.14166666666666666,
+        "per_class": [
+          0.0,
+          0.0125,
+          0.004166666666666667,
+          0.008333333333333333,
+          0.004166666666666667,
+          0.09583333333333334,
+          0.0375
+        ]
+      },
+      "invoke": {
+        "p50_ms": 21.463615994434804,
+        "p95_ms": 23.616842681076378
+      },
+      "reviewed_background": {
+        "images": 69,
+        "shared_per_image": 0.0,
+        "shared_any": 0.0,
+        "all_per_image": 0.07246376811594203,
+        "all_any": 0.057971014492753624,
+        "per_class": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.07246376811594203,
+          0.0
+        ]
+      }
+    },
+    "0.85": {
+      "eai": {
+        "total_mae_per_image": 1.8266666666666667,
+        "mean_abs_error_per_image_class": 0.32904761904761903,
+        "mean_abs_error_per_image_class_region": 0.12047619047619047,
+        "exact_total_images": 133,
+        "objects_predicted": 2849,
+        "target_objects": 3905,
+        "centroid_matches": 2617,
+        "centroid_precision": 0.9185679185679185,
+        "centroid_recall": 0.6701664532650448,
+        "centroid_f1": 0.7749481788569736,
+        "matched_centroid_mean_distance_input_px": 2.827836120403222,
+        "matched_location_accuracy": 0.9858616736721437,
+        "location_recall_all_ground_truth": 0.6606914212548015,
+        "list_exact_n": 88,
+        "list_exact_match": 0.14666666666666667
+      },
+      "coco_background": {
+        "images": 240,
+        "shared_per_image": 0.0125,
+        "shared_any": 0.0125,
+        "all_per_image": 0.058333333333333334,
+        "all_any": 0.05416666666666667,
+        "per_class": [
+          0.0,
+          0.008333333333333333,
+          0.0,
+          0.0,
+          0.004166666666666667,
+          0.03333333333333333,
+          0.0125
+        ]
+      },
+      "invoke": {
+        "p50_ms": 21.463615994434804,
+        "p95_ms": 23.616842681076378
+      },
+      "reviewed_background": {
+        "images": 69,
+        "shared_per_image": 0.0,
+        "shared_any": 0.0,
+        "all_per_image": 0.028985507246376812,
+        "all_any": 0.028985507246376812,
+        "per_class": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.028985507246376812,
+          0.0
+        ]
+      }
+    },
+    "0.9": {
+      "eai": {
+        "total_mae_per_image": 2.2666666666666666,
+        "mean_abs_error_per_image_class": 0.37142857142857144,
+        "mean_abs_error_per_image_class_region": 0.1346031746031746,
+        "exact_total_images": 86,
+        "objects_predicted": 2567,
+        "target_objects": 3905,
+        "centroid_matches": 2399,
+        "centroid_precision": 0.9345539540319439,
+        "centroid_recall": 0.6143405889884763,
+        "centroid_f1": 0.7413473423980222,
+        "matched_centroid_mean_distance_input_px": 2.8563097859689064,
+        "matched_location_accuracy": 0.9845769070446019,
+        "location_recall_all_ground_truth": 0.6048655569782331,
+        "list_exact_n": 62,
+        "list_exact_match": 0.10333333333333333
+      },
+      "coco_background": {
+        "images": 240,
+        "shared_per_image": 0.008333333333333333,
+        "shared_any": 0.008333333333333333,
+        "all_per_image": 0.020833333333333332,
+        "all_any": 0.016666666666666666,
+        "per_class": [
+          0.0,
+          0.004166666666666667,
+          0.0,
+          0.0,
+          0.004166666666666667,
+          0.0125,
+          0.0
+        ]
+      },
+      "invoke": {
+        "p50_ms": 21.463615994434804,
+        "p95_ms": 23.616842681076378
+      },
+      "reviewed_background": {
+        "images": 69,
+        "shared_per_image": 0.0,
+        "shared_any": 0.0,
+        "all_per_image": 0.014492753623188406,
+        "all_any": 0.014492753623188406,
+        "per_class": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.014492753623188406,
+          0.0
+        ]
+      }
+    }
+  },
+  "baseline_dev": {
+    "0.5": {
+      "eai": {
+        "total_mae_per_image": 1.3183333333333334,
+        "mean_abs_error_per_image_class": 0.34023809523809523,
+        "mean_abs_error_per_image_class_region": 0.12833333333333333,
+        "exact_total_images": 170,
+        "objects_predicted": 4552,
+        "target_objects": 3905,
+        "centroid_matches": 3362,
+        "centroid_precision": 0.7385764499121266,
+        "centroid_recall": 0.8609475032010243,
+        "centroid_f1": 0.7950809979898309,
+        "matched_centroid_mean_distance_input_px": 2.699463152718338,
+        "matched_location_accuracy": 0.9872099940511601,
+        "location_recall_all_ground_truth": 0.8499359795134444,
+        "list_exact_n": 95,
+        "list_exact_match": 0.15833333333333333
+      },
+      "coco_background": {
+        "images": 240,
+        "shared_per_image": 10.991666666666667,
+        "shared_any": 0.9958333333333333,
+        "all_per_image": 14.4,
+        "all_any": 1.0,
+        "per_class": [
+          3.5625,
+          0.9666666666666667,
+          2.620833333333333,
+          2.1,
+          1.7416666666666667,
+          1.2666666666666666,
+          2.1416666666666666
+        ]
+      },
+      "invoke": {
+        "p50_ms": 17.742581519996747,
+        "p95_ms": 19.66276766906958
+      },
+      "reviewed_background": {
+        "images": 69,
+        "shared_per_image": 10.46376811594203,
+        "shared_any": 0.9855072463768116,
+        "all_per_image": 13.81159420289855,
+        "all_any": 1.0,
+        "per_class": [
+          3.463768115942029,
+          0.8695652173913043,
+          2.8260869565217392,
+          1.6231884057971016,
+          1.681159420289855,
+          0.9855072463768116,
+          2.36231884057971
+        ]
+      }
+    },
+    "0.6": {
+      "eai": {
+        "total_mae_per_image": 1.0483333333333333,
+        "mean_abs_error_per_image_class": 0.30452380952380953,
+        "mean_abs_error_per_image_class_region": 0.1176984126984127,
+        "exact_total_images": 199,
+        "objects_predicted": 4268,
+        "target_objects": 3905,
+        "centroid_matches": 3299,
+        "centroid_precision": 0.7729615745079662,
+        "centroid_recall": 0.8448143405889885,
+        "centroid_f1": 0.8072923039275663,
+        "matched_centroid_mean_distance_input_px": 2.71840445308778,
+        "matched_location_accuracy": 0.9866626250378903,
+        "location_recall_all_ground_truth": 0.8335467349551856,
+        "list_exact_n": 107,
+        "list_exact_match": 0.17833333333333334
+      },
+      "coco_background": {
+        "images": 240,
+        "shared_per_image": 9.275,
+        "shared_any": 0.9916666666666667,
+        "all_per_image": 12.216666666666667,
+        "all_any": 1.0,
+        "per_class": [
+          3.1083333333333334,
+          0.7958333333333333,
+          2.191666666666667,
+          1.8416666666666666,
+          1.3375,
+          1.1166666666666667,
+          1.825
+        ]
+      },
+      "invoke": {
+        "p50_ms": 17.742581519996747,
+        "p95_ms": 19.66276766906958
+      },
+      "reviewed_background": {
+        "images": 69,
+        "shared_per_image": 8.72463768115942,
+        "shared_any": 0.9855072463768116,
+        "all_per_image": 11.594202898550725,
+        "all_any": 1.0,
+        "per_class": [
+          2.9420289855072466,
+          0.7246376811594203,
+          2.347826086956522,
+          1.4057971014492754,
+          1.3043478260869565,
+          0.8405797101449275,
+          2.028985507246377
+        ]
+      }
+    },
+    "0.7": {
+      "eai": {
+        "total_mae_per_image": 0.9066666666666666,
+        "mean_abs_error_per_image_class": 0.2733333333333333,
+        "mean_abs_error_per_image_class_region": 0.10809523809523809,
+        "exact_total_images": 234,
+        "objects_predicted": 3959,
+        "target_objects": 3905,
+        "centroid_matches": 3216,
+        "centroid_precision": 0.8123263450366254,
+        "centroid_recall": 0.8235595390524968,
+        "centroid_f1": 0.8179043743641913,
+        "matched_centroid_mean_distance_input_px": 2.770129316105872,
+        "matched_location_accuracy": 0.9872512437810945,
+        "location_recall_all_ground_truth": 0.8130601792573624,
+        "list_exact_n": 123,
+        "list_exact_match": 0.205
+      },
+      "coco_background": {
+        "images": 240,
+        "shared_per_image": 7.4625,
+        "shared_any": 0.9875,
+        "all_per_image": 9.804166666666667,
+        "all_any": 1.0,
+        "per_class": [
+          2.5541666666666667,
+          0.625,
+          1.7166666666666666,
+          1.4791666666666667,
+          1.0875,
+          0.9375,
+          1.4041666666666666
+        ]
+      },
+      "invoke": {
+        "p50_ms": 17.742581519996747,
+        "p95_ms": 19.66276766906958
+      },
+      "reviewed_background": {
+        "images": 69,
+        "shared_per_image": 6.971014492753623,
+        "shared_any": 0.9855072463768116,
+        "all_per_image": 9.057971014492754,
+        "all_any": 1.0,
+        "per_class": [
+          2.289855072463768,
+          0.5217391304347826,
+          1.8985507246376812,
+          1.1594202898550725,
+          1.1014492753623188,
+          0.6956521739130435,
+          1.391304347826087
+        ]
+      }
+    },
+    "0.8": {
+      "eai": {
+        "total_mae_per_image": 0.9566666666666667,
+        "mean_abs_error_per_image_class": 0.25952380952380955,
+        "mean_abs_error_per_image_class_region": 0.1007936507936508,
+        "exact_total_images": 233,
+        "objects_predicted": 3587,
+        "target_objects": 3905,
+        "centroid_matches": 3087,
+        "centroid_precision": 0.8606077502090884,
+        "centroid_recall": 0.7905249679897567,
+        "centroid_f1": 0.8240790176187934,
+        "matched_centroid_mean_distance_input_px": 2.8179427910584463,
+        "matched_location_accuracy": 0.9883381924198251,
+        "location_recall_all_ground_truth": 0.7813060179257363,
+        "list_exact_n": 133,
+        "list_exact_match": 0.22166666666666668
+      },
+      "coco_background": {
+        "images": 240,
+        "shared_per_image": 5.441666666666666,
+        "shared_any": 0.9666666666666667,
+        "all_per_image": 7.170833333333333,
+        "all_any": 1.0,
+        "per_class": [
+          1.8833333333333333,
+          0.43333333333333335,
+          1.2666666666666666,
+          1.075,
+          0.7833333333333333,
+          0.7083333333333334,
+          1.0208333333333333
+        ]
+      },
+      "invoke": {
+        "p50_ms": 17.742581519996747,
+        "p95_ms": 19.66276766906958
+      },
+      "reviewed_background": {
+        "images": 69,
+        "shared_per_image": 5.086956521739131,
+        "shared_any": 0.9565217391304348,
+        "all_per_image": 6.72463768115942,
+        "all_any": 1.0,
+        "per_class": [
+          1.6666666666666667,
+          0.37681159420289856,
+          1.391304347826087,
+          0.855072463768116,
+          0.7971014492753623,
+          0.5652173913043478,
+          1.0724637681159421
+        ]
+      }
+    },
+    "0.85": {
+      "eai": {
+        "total_mae_per_image": 1.1166666666666667,
+        "mean_abs_error_per_image_class": 0.2661904761904762,
+        "mean_abs_error_per_image_class_region": 0.10158730158730159,
+        "exact_total_images": 206,
+        "objects_predicted": 3405,
+        "target_objects": 3905,
+        "centroid_matches": 2990,
+        "centroid_precision": 0.8781204111600588,
+        "centroid_recall": 0.765685019206146,
+        "centroid_f1": 0.8180574555403557,
+        "matched_centroid_mean_distance_input_px": 2.831058909432168,
+        "matched_location_accuracy": 0.9876254180602007,
+        "location_recall_all_ground_truth": 0.7562099871959027,
+        "list_exact_n": 130,
+        "list_exact_match": 0.21666666666666667
+      },
+      "coco_background": {
+        "images": 240,
+        "shared_per_image": 4.45,
+        "shared_any": 0.9375,
+        "all_per_image": 5.854166666666667,
+        "all_any": 0.9791666666666666,
+        "per_class": [
+          1.5458333333333334,
+          0.36666666666666664,
+          1.0416666666666667,
+          0.8916666666666667,
+          0.6041666666666666,
+          0.6041666666666666,
+          0.8
+        ]
+      },
+      "invoke": {
+        "p50_ms": 17.742581519996747,
+        "p95_ms": 19.66276766906958
+      },
+      "reviewed_background": {
+        "images": 69,
+        "shared_per_image": 4.159420289855072,
+        "shared_any": 0.9420289855072463,
+        "all_per_image": 5.420289855072464,
+        "all_any": 0.9855072463768116,
+        "per_class": [
+          1.3623188405797102,
+          0.2898550724637681,
+          1.173913043478261,
+          0.7246376811594203,
+          0.6086956521739131,
+          0.4492753623188406,
+          0.8115942028985508
+        ]
+      }
+    },
+    "0.9": {
+      "eai": {
+        "total_mae_per_image": 1.4316666666666666,
+        "mean_abs_error_per_image_class": 0.29023809523809524,
+        "mean_abs_error_per_image_class_region": 0.10817460317460317,
+        "exact_total_images": 152,
+        "objects_predicted": 3112,
+        "target_objects": 3905,
+        "centroid_matches": 2816,
+        "centroid_precision": 0.9048843187660668,
+        "centroid_recall": 0.7211267605633803,
+        "centroid_f1": 0.8026222032207496,
+        "matched_centroid_mean_distance_input_px": 2.8474417801689564,
+        "matched_location_accuracy": 0.9868607954545454,
+        "location_recall_all_ground_truth": 0.711651728553137,
+        "list_exact_n": 104,
+        "list_exact_match": 0.17333333333333334
+      },
+      "coco_background": {
+        "images": 240,
+        "shared_per_image": 3.3833333333333333,
+        "shared_any": 0.8958333333333334,
+        "all_per_image": 4.475,
+        "all_any": 0.9666666666666667,
+        "per_class": [
+          1.1541666666666666,
+          0.275,
+          0.7708333333333334,
+          0.7375,
+          0.44583333333333336,
+          0.5083333333333333,
+          0.5833333333333334
+        ]
+      },
+      "invoke": {
+        "p50_ms": 17.742581519996747,
+        "p95_ms": 19.66276766906958
+      },
+      "reviewed_background": {
+        "images": 69,
+        "shared_per_image": 3.0144927536231885,
+        "shared_any": 0.8985507246376812,
+        "all_per_image": 3.9565217391304346,
+        "all_any": 0.9710144927536232,
+        "per_class": [
+          1.0,
+          0.2028985507246377,
+          0.8405797101449275,
+          0.5652173913043478,
+          0.4057971014492754,
+          0.37681159420289856,
+          0.5652173913043478
+        ]
+      }
+    }
+  },
+  "candidate": {
+    "0.7": {
+      "eai": {
+        "total_mae_per_image": 1.2433333333333334,
+        "mean_abs_error_per_image_class": 0.30428571428571427,
+        "mean_abs_error_per_image_class_region": 0.11523809523809524,
+        "exact_total_images": 187,
+        "objects_predicted": 3444,
+        "target_objects": 3996,
+        "centroid_matches": 2985,
+        "centroid_precision": 0.8667247386759582,
+        "centroid_recall": 0.746996996996997,
+        "centroid_f1": 0.8024193548387096,
+        "matched_centroid_mean_distance_input_px": 2.70722627576444,
+        "matched_location_accuracy": 0.9882747068676717,
+        "location_recall_all_ground_truth": 0.7382382382382382,
+        "list_exact_n": 99,
+        "list_exact_match": 0.165
+      },
+      "coco_background": {
+        "images": 240,
+        "shared_per_image": 0.041666666666666664,
+        "shared_any": 0.041666666666666664,
+        "all_per_image": 0.45416666666666666,
+        "all_any": 0.2916666666666667,
+        "per_class": [
+          0.008333333333333333,
+          0.0125,
+          0.0125,
+          0.004166666666666667,
+          0.004166666666666667,
+          0.32916666666666666,
+          0.08333333333333333
+        ]
+      },
+      "invoke": {
+        "p50_ms": 21.347919013351202,
+        "p95_ms": 23.415630977251567
+      },
+      "reviewed_background": {
+        "images": 75,
+        "shared_per_image": 0.05333333333333334,
+        "shared_any": 0.05333333333333334,
+        "all_per_image": 0.3333333333333333,
+        "all_any": 0.22666666666666666,
+        "per_class": [
+          0.0,
+          0.04,
+          0.0,
+          0.0,
+          0.013333333333333334,
+          0.24,
+          0.04
+        ]
+      }
+    },
+    "0.8": {
+      "eai": {
+        "total_mae_per_image": 1.5916666666666666,
+        "mean_abs_error_per_image_class": 0.32404761904761903,
+        "mean_abs_error_per_image_class_region": 0.11865079365079365,
+        "exact_total_images": 161,
+        "objects_predicted": 3087,
+        "target_objects": 3996,
+        "centroid_matches": 2790,
+        "centroid_precision": 0.9037900874635568,
+        "centroid_recall": 0.6981981981981982,
+        "centroid_f1": 0.7878017789072427,
+        "matched_centroid_mean_distance_input_px": 2.7620833913973515,
+        "matched_location_accuracy": 0.9885304659498207,
+        "location_recall_all_ground_truth": 0.6901901901901902,
+        "list_exact_n": 95,
+        "list_exact_match": 0.15833333333333333
+      },
+      "coco_background": {
+        "images": 240,
+        "shared_per_image": 0.0125,
+        "shared_any": 0.0125,
+        "all_per_image": 0.12083333333333333,
+        "all_any": 0.10416666666666667,
+        "per_class": [
+          0.004166666666666667,
+          0.0,
+          0.004166666666666667,
+          0.0,
+          0.004166666666666667,
+          0.08333333333333333,
+          0.025
+        ]
+      },
+      "invoke": {
+        "p50_ms": 21.347919013351202,
+        "p95_ms": 23.415630977251567
+      },
+      "reviewed_background": {
+        "images": 75,
+        "shared_per_image": 0.013333333333333334,
+        "shared_any": 0.013333333333333334,
+        "all_per_image": 0.10666666666666667,
+        "all_any": 0.09333333333333334,
+        "per_class": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.013333333333333334,
+          0.06666666666666667,
+          0.02666666666666667
+        ]
+      }
+    },
+    "0.9": {
+      "eai": {
+        "total_mae_per_image": 2.33,
+        "mean_abs_error_per_image_class": 0.38142857142857145,
+        "mean_abs_error_per_image_class_region": 0.13777777777777778,
+        "exact_total_images": 83,
+        "objects_predicted": 2604,
+        "target_objects": 3996,
+        "centroid_matches": 2447,
+        "centroid_precision": 0.9397081413210445,
+        "centroid_recall": 0.6123623623623624,
+        "centroid_f1": 0.7415151515151515,
+        "matched_centroid_mean_distance_input_px": 2.809213917911645,
+        "matched_location_accuracy": 0.984879444217409,
+        "location_recall_all_ground_truth": 0.6031031031031031,
+        "list_exact_n": 60,
+        "list_exact_match": 0.1
+      },
+      "coco_background": {
+        "images": 240,
+        "shared_per_image": 0.008333333333333333,
+        "shared_any": 0.008333333333333333,
+        "all_per_image": 0.058333333333333334,
+        "all_any": 0.05416666666666667,
+        "per_class": [
+          0.004166666666666667,
+          0.0,
+          0.0,
+          0.0,
+          0.004166666666666667,
+          0.029166666666666667,
+          0.020833333333333332
+        ]
+      },
+      "invoke": {
+        "p50_ms": 21.347919013351202,
+        "p95_ms": 23.415630977251567
+      },
+      "reviewed_background": {
+        "images": 75,
+        "shared_per_image": 0.013333333333333334,
+        "shared_any": 0.013333333333333334,
+        "all_per_image": 0.05333333333333334,
+        "all_any": 0.05333333333333334,
+        "per_class": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.013333333333333334,
+          0.013333333333333334,
+          0.02666666666666667
+        ]
+      }
+    }
+  },
+  "baseline": {
+    "0.7": {
+      "eai": {
+        "total_mae_per_image": 1.0216666666666667,
+        "mean_abs_error_per_image_class": 0.3007142857142857,
+        "mean_abs_error_per_image_class_region": 0.11515873015873015,
+        "exact_total_images": 213,
+        "objects_predicted": 4033,
+        "target_objects": 3996,
+        "centroid_matches": 3256,
+        "centroid_precision": 0.8073394495412844,
+        "centroid_recall": 0.8148148148148148,
+        "centroid_f1": 0.8110599078341014,
+        "matched_centroid_mean_distance_input_px": 2.7151207741184904,
+        "matched_location_accuracy": 0.9886363636363636,
+        "location_recall_all_ground_truth": 0.8055555555555556,
+        "list_exact_n": 97,
+        "list_exact_match": 0.16166666666666665
+      },
+      "coco_background": {
+        "images": 240,
+        "shared_per_image": 7.808333333333334,
+        "shared_any": 0.975,
+        "all_per_image": 10.333333333333334,
+        "all_any": 0.9916666666666667,
+        "per_class": [
+          2.675,
+          0.5875,
+          1.8791666666666667,
+          1.675,
+          0.9916666666666667,
+          1.0083333333333333,
+          1.5166666666666666
+        ]
+      },
+      "invoke": {
+        "p50_ms": 17.8695929935202,
+        "p95_ms": 19.74775691051036
+      },
+      "reviewed_background": {
+        "images": 75,
+        "shared_per_image": 6.386666666666667,
+        "shared_any": 0.9866666666666667,
+        "all_per_image": 8.493333333333334,
+        "all_any": 1.0,
+        "per_class": [
+          2.1466666666666665,
+          0.5066666666666667,
+          1.68,
+          1.2,
+          0.8533333333333334,
+          0.8933333333333333,
+          1.2133333333333334
+        ]
+      }
+    },
+    "0.8": {
+      "eai": {
+        "total_mae_per_image": 1.0983333333333334,
+        "mean_abs_error_per_image_class": 0.2897619047619048,
+        "mean_abs_error_per_image_class_region": 0.11055555555555556,
+        "exact_total_images": 203,
+        "objects_predicted": 3661,
+        "target_objects": 3996,
+        "centroid_matches": 3116,
+        "centroid_precision": 0.8511335700628244,
+        "centroid_recall": 0.7797797797797797,
+        "centroid_f1": 0.8138957816377171,
+        "matched_centroid_mean_distance_input_px": 2.788107786955731,
+        "matched_location_accuracy": 0.9881258023106547,
+        "location_recall_all_ground_truth": 0.7705205205205206,
+        "list_exact_n": 107,
+        "list_exact_match": 0.17833333333333334
+      },
+      "coco_background": {
+        "images": 240,
+        "shared_per_image": 5.75,
+        "shared_any": 0.9458333333333333,
+        "all_per_image": 7.558333333333334,
+        "all_any": 0.9791666666666666,
+        "per_class": [
+          2.0791666666666666,
+          0.425,
+          1.3208333333333333,
+          1.3,
+          0.625,
+          0.7208333333333333,
+          1.0875
+        ]
+      },
+      "invoke": {
+        "p50_ms": 17.8695929935202,
+        "p95_ms": 19.74775691051036
+      },
+      "reviewed_background": {
+        "images": 75,
+        "shared_per_image": 4.493333333333333,
+        "shared_any": 0.9333333333333333,
+        "all_per_image": 6.12,
+        "all_any": 0.9733333333333334,
+        "per_class": [
+          1.6,
+          0.36,
+          1.1333333333333333,
+          0.88,
+          0.52,
+          0.7066666666666667,
+          0.92
+        ]
+      }
+    },
+    "0.9": {
+      "eai": {
+        "total_mae_per_image": 1.5416666666666667,
+        "mean_abs_error_per_image_class": 0.30357142857142855,
+        "mean_abs_error_per_image_class_region": 0.11293650793650793,
+        "exact_total_images": 156,
+        "objects_predicted": 3165,
+        "target_objects": 3996,
+        "centroid_matches": 2851,
+        "centroid_precision": 0.9007898894154819,
+        "centroid_recall": 0.7134634634634635,
+        "centroid_f1": 0.7962575059349253,
+        "matched_centroid_mean_distance_input_px": 2.8226910631108844,
+        "matched_location_accuracy": 0.9877236057523676,
+        "location_recall_all_ground_truth": 0.7047047047047047,
+        "list_exact_n": 101,
+        "list_exact_match": 0.16833333333333333
+      },
+      "coco_background": {
+        "images": 240,
+        "shared_per_image": 3.4916666666666667,
+        "shared_any": 0.8916666666666667,
+        "all_per_image": 4.579166666666667,
+        "all_any": 0.9458333333333333,
+        "per_class": [
+          1.2375,
+          0.22916666666666666,
+          0.8833333333333333,
+          0.8041666666666667,
+          0.3375,
+          0.44166666666666665,
+          0.6458333333333334
+        ]
+      },
+      "invoke": {
+        "p50_ms": 17.8695929935202,
+        "p95_ms": 19.74775691051036
+      },
+      "reviewed_background": {
+        "images": 75,
+        "shared_per_image": 3.0,
+        "shared_any": 0.84,
+        "all_per_image": 3.96,
+        "all_any": 0.9333333333333333,
+        "per_class": [
+          0.96,
+          0.18666666666666668,
+          0.92,
+          0.52,
+          0.41333333333333333,
+          0.37333333333333335,
+          0.5866666666666667
+        ]
+      }
+    }
+  }
+}

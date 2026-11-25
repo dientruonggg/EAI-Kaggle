@@ -1,0 +1,12 @@
+# Linux lab gateway. Replace placeholders before deployment.
+# Keep only the rules for verified lab services.
+tunnel: 00000000-0000-0000-0000-000000000000
+credentials-file: /etc/cloudflared/esp32-lab/TUNNEL-UUID.json
+
+ingress:
+  - hostname: esp32-http.example.invalid
+    path: '^/healthz$'
+    service: http://192.0.2.10:80
+  - hostname: esp32-ssh.example.invalid
+    service: ssh://192.0.2.10:22
+  - service: http_status:404

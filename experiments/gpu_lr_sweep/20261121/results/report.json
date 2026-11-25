@@ -1,0 +1,1321 @@
+{
+  "scope": "dev selection, one seed and five epochs",
+  "models": {
+    "bbox": {
+      "benchmark": [
+        {
+          "model": "bbox",
+          "batch": 128,
+          "devices": [
+            "/job:localhost/replica:0/task:0/device:GPU:0",
+            "/job:localhost/replica:0/task:0/device:GPU:0"
+          ],
+          "warmup_steps": 5,
+          "timed_steps": 20,
+          "seconds": 0.6379480389878154,
+          "images_per_sec": 4012.8660071778904,
+          "gpu_allocator": {
+            "current": 8243200,
+            "peak": 755795968
+          },
+          "host_peak_rss_kib": 1704048
+        },
+        {
+          "model": "bbox",
+          "batch": 24,
+          "devices": [
+            "/job:localhost/replica:0/task:0/device:GPU:0",
+            "/job:localhost/replica:0/task:0/device:GPU:0"
+          ],
+          "warmup_steps": 5,
+          "timed_steps": 20,
+          "seconds": 0.26041460398118943,
+          "images_per_sec": 1843.214599572426,
+          "gpu_allocator": {
+            "current": 5192960,
+            "peak": 198822144
+          },
+          "host_peak_rss_kib": 1642708
+        },
+        {
+          "model": "bbox",
+          "batch": 64,
+          "devices": [
+            "/job:localhost/replica:0/task:0/device:GPU:0",
+            "/job:localhost/replica:0/task:0/device:GPU:0"
+          ],
+          "warmup_steps": 5,
+          "timed_steps": 20,
+          "seconds": 0.39809473796049133,
+          "images_per_sec": 3215.3150442471633,
+          "gpu_allocator": {
+            "current": 6326528,
+            "peak": 412947712
+          },
+          "host_peak_rss_kib": 1668800
+        }
+      ],
+      "batch": 128,
+      "metric": "map50",
+      "selected_lr": 0.0014,
+      "delta_vs_baseline": 0.008320138932062099,
+      "ranked_trials": [
+        {
+          "status": "complete",
+          "model": "bbox",
+          "batch": 128,
+          "seed": 20261121,
+          "limit_mib": 6144,
+          "warm_lr": 0.002,
+          "fine_lr": 0.0014,
+          "train": 4800,
+          "dev": 600,
+          "centroid_radius": 8.0,
+          "split_sha256": "52df45d65c5b61ec59ebd1c38c34da586108d6a77a6e7cc69c6686a3d4279ef1",
+          "h5_sha256": "5c9415fd2486b2d10cd66a8406449fe72163597c085fba245d6e3107be0a564b",
+          "epochs": [
+            {
+              "epoch": 1,
+              "warm": true,
+              "lr": 0.002,
+              "loss": 9.19977707611887,
+              "steps": 38,
+              "seconds": 5.830155338975601,
+              "images_per_sec": 823.3056789947202,
+              "dev_seconds": 10.097022180969361,
+              "gpu_allocator": {
+                "current": 6993408,
+                "peak": 449826816
+              },
+              "order_augmentation_sha256": "d79d884ab3dcedfb8ddedcddf210087a52119551c978294721cd08d00044ba23",
+              "checkpoint": "epoch-01.weights.h5",
+              "checkpoint_sha256": "4310bb9f329bb1cc0d26d49cd31a9ae1ef116af31cfda0e4118fb0d79fef9305",
+              "metrics": {
+                "total_mae_per_image": 5.263333333333334,
+                "mean_abs_error_per_image_class": 0.8942857142857142,
+                "mean_abs_error_per_image_class_region": 0.32936507936507936,
+                "exact_total_images": 12,
+                "objects_predicted": 773,
+                "target_objects": 3905,
+                "centroid_matches": 66,
+                "centroid_precision": 0.08538163001293661,
+                "centroid_recall": 0.016901408450704224,
+                "centroid_f1": 0.02821718683197948,
+                "matched_centroid_mean_distance_input_px": 5.309398770623157,
+                "matched_location_accuracy": 0.9545454545454546,
+                "location_recall_all_ground_truth": 0.016133162612035852,
+                "map50": 0.003104335725439469,
+                "threshold": 0.7,
+                "list_exact_match": 0.0
+              }
+            },
+            {
+              "epoch": 2,
+              "warm": true,
+              "lr": 0.002,
+              "loss": 5.924572656029149,
+              "steps": 38,
+              "seconds": 1.4257087639998645,
+              "images_per_sec": 3366.7465061612374,
+              "dev_seconds": 9.723626313963905,
+              "gpu_allocator": {
+                "current": 6993408,
+                "peak": 449826816
+              },
+              "order_augmentation_sha256": "bb0df0e34483b1e0ebb3f51b1bc73caf095e1649d8c61823de6710700a3c531e",
+              "checkpoint": "epoch-02.weights.h5",
+              "checkpoint_sha256": "a8719abc5cc59e4d3f2288c00611705b87d5aafd14d9ce4c24144068763b7500",
+              "metrics": {
+                "total_mae_per_image": 5.325,
+                "mean_abs_error_per_image_class": 0.8935714285714286,
+                "mean_abs_error_per_image_class_region": 0.3202380952380952,
+                "exact_total_images": 13,
+                "objects_predicted": 726,
+                "target_objects": 3905,
+                "centroid_matches": 171,
+                "centroid_precision": 0.23553719008264462,
+                "centroid_recall": 0.04379001280409731,
+                "centroid_f1": 0.0738501403584539,
+                "matched_centroid_mean_distance_input_px": 4.93174456554856,
+                "matched_location_accuracy": 0.9473684210526315,
+                "location_recall_all_ground_truth": 0.04148527528809219,
+                "map50": 0.01844109343425678,
+                "threshold": 0.65,
+                "list_exact_match": 0.0016666666666666668
+              }
+            },
+            {
+              "epoch": 3,
+              "warm": false,
+              "lr": 0.0014,
+              "loss": 4.885032453035054,
+              "steps": 38,
+              "seconds": 7.261841321014799,
+              "images_per_sec": 660.9893810416156,
+              "dev_seconds": 10.03710629203124,
+              "gpu_allocator": {
+                "current": 8212480,
+                "peak": 756652544
+              },
+              "order_augmentation_sha256": "ac527a865772023e95519475d6bec64e9ca19d5be5a43e3c2328fe599b3b8637",
+              "checkpoint": "epoch-03.weights.h5",
+              "checkpoint_sha256": "3f848b430830875d3ee049d3b73588ff95410669097a45716cccba83abc12751",
+              "metrics": {
+                "total_mae_per_image": 5.836666666666667,
+                "mean_abs_error_per_image_class": 0.8790476190476191,
+                "mean_abs_error_per_image_class_region": 0.2974603174603175,
+                "exact_total_images": 5,
+                "objects_predicted": 403,
+                "target_objects": 3905,
+                "centroid_matches": 207,
+                "centroid_precision": 0.5136476426799007,
+                "centroid_recall": 0.0530089628681178,
+                "centroid_f1": 0.09610027855153204,
+                "matched_centroid_mean_distance_input_px": 4.995386730078432,
+                "matched_location_accuracy": 0.9565217391304348,
+                "location_recall_all_ground_truth": 0.05070422535211268,
+                "map50": 0.0812344557378686,
+                "threshold": 0.55,
+                "list_exact_match": 0.0
+              }
+            },
+            {
+              "epoch": 4,
+              "warm": false,
+              "lr": 0.0008259999999999999,
+              "loss": 4.052973389625549,
+              "steps": 38,
+              "seconds": 2.0634698569774628,
+              "images_per_sec": 2326.1788796037767,
+              "dev_seconds": 8.397269915032666,
+              "gpu_allocator": {
+                "current": 8212736,
+                "peak": 756652544
+              },
+              "order_augmentation_sha256": "1c484cc3463ae0221ee74405ba9e972f0fcfa7ff55afc20b0d2aa2bb5bfa249a",
+              "checkpoint": "epoch-04.weights.h5",
+              "checkpoint_sha256": "c631cdf00f030a9c1cc8a32a1c7edab16d2170f3e920350a3bde258a682fabc5",
+              "metrics": {
+                "total_mae_per_image": 5.395,
+                "mean_abs_error_per_image_class": 0.8483333333333334,
+                "mean_abs_error_per_image_class_region": 0.29023809523809524,
+                "exact_total_images": 7,
+                "objects_predicted": 670,
+                "target_objects": 3905,
+                "centroid_matches": 396,
+                "centroid_precision": 0.591044776119403,
+                "centroid_recall": 0.10140845070422536,
+                "centroid_f1": 0.17311475409836066,
+                "matched_centroid_mean_distance_input_px": 4.397573487349862,
+                "matched_location_accuracy": 0.9646464646464646,
+                "location_recall_all_ground_truth": 0.09782330345710627,
+                "map50": 0.11682370695183879,
+                "threshold": 0.55,
+                "list_exact_match": 0.0
+              }
+            },
+            {
+              "epoch": 5,
+              "warm": false,
+              "lr": 0.000252,
+              "loss": 3.8401576970752918,
+              "steps": 38,
+              "seconds": 2.027895880979486,
+              "images_per_sec": 2366.985428108652,
+              "dev_seconds": 8.355398202023935,
+              "gpu_allocator": {
+                "current": 8212992,
+                "peak": 756652544
+              },
+              "order_augmentation_sha256": "e03ad93c7ec745d4b959cba1634c6ac716482d36ca5fff83455c63d19496deb5",
+              "checkpoint": "epoch-05.weights.h5",
+              "checkpoint_sha256": "035dac17adf47c0894d14b346dbe98edd62d56259d35b4527069dab1b8400215",
+              "metrics": {
+                "total_mae_per_image": 5.566666666666666,
+                "mean_abs_error_per_image_class": 0.8466666666666667,
+                "mean_abs_error_per_image_class_region": 0.28634920634920635,
+                "exact_total_images": 5,
+                "objects_predicted": 565,
+                "target_objects": 3905,
+                "centroid_matches": 386,
+                "centroid_precision": 0.6831858407079646,
+                "centroid_recall": 0.09884763124199744,
+                "centroid_f1": 0.1727069351230425,
+                "matched_centroid_mean_distance_input_px": 4.429982199037655,
+                "matched_location_accuracy": 0.9715025906735751,
+                "location_recall_all_ground_truth": 0.09603072983354674,
+                "map50": 0.14341270842600648,
+                "threshold": 0.65,
+                "list_exact_match": 0.0
+              }
+            }
+          ],
+          "initial_weights_sha256": "085481310a8cb64ed325c7e4e33fe05e5fd3c13f4df4ded8deecaabe5d30325b",
+          "tensorflow": "2.19.0",
+          "devices": [
+            "/job:localhost/replica:0/task:0/device:GPU:0",
+            "/job:localhost/replica:0/task:0/device:GPU:0"
+          ],
+          "wall_seconds": 77.00515515200095,
+          "host_peak_rss_kib": 2257212,
+          "record": "bbox/0.0014/trial.json"
+        },
+        {
+          "status": "complete",
+          "model": "bbox",
+          "batch": 128,
+          "seed": 20261121,
+          "limit_mib": 6144,
+          "warm_lr": 0.002,
+          "fine_lr": 0.0007,
+          "train": 4800,
+          "dev": 600,
+          "centroid_radius": 8.0,
+          "split_sha256": "52df45d65c5b61ec59ebd1c38c34da586108d6a77a6e7cc69c6686a3d4279ef1",
+          "h5_sha256": "5c9415fd2486b2d10cd66a8406449fe72163597c085fba245d6e3107be0a564b",
+          "epochs": [
+            {
+              "epoch": 1,
+              "warm": true,
+              "lr": 0.002,
+              "loss": 9.199777063570524,
+              "steps": 38,
+              "seconds": 6.139130975003354,
+              "images_per_sec": 781.8696195836378,
+              "dev_seconds": 10.183881232980639,
+              "gpu_allocator": {
+                "current": 6993408,
+                "peak": 449826560
+              },
+              "order_augmentation_sha256": "d79d884ab3dcedfb8ddedcddf210087a52119551c978294721cd08d00044ba23",
+              "checkpoint": "epoch-01.weights.h5",
+              "checkpoint_sha256": "365b0484d954ccfacb02e218d502a313e6d0484a8bde3bf0308e33dd83696a15",
+              "metrics": {
+                "total_mae_per_image": 5.263333333333334,
+                "mean_abs_error_per_image_class": 0.8942857142857142,
+                "mean_abs_error_per_image_class_region": 0.32936507936507936,
+                "exact_total_images": 12,
+                "objects_predicted": 773,
+                "target_objects": 3905,
+                "centroid_matches": 66,
+                "centroid_precision": 0.08538163001293661,
+                "centroid_recall": 0.016901408450704224,
+                "centroid_f1": 0.02821718683197948,
+                "matched_centroid_mean_distance_input_px": 5.309397800405934,
+                "matched_location_accuracy": 0.9545454545454546,
+                "location_recall_all_ground_truth": 0.016133162612035852,
+                "map50": 0.0031043269175770605,
+                "threshold": 0.7,
+                "list_exact_match": 0.0
+              }
+            },
+            {
+              "epoch": 2,
+              "warm": true,
+              "lr": 0.002,
+              "loss": 5.924572543094032,
+              "steps": 38,
+              "seconds": 2.0563418840174563,
+              "images_per_sec": 2334.242198394697,
+              "dev_seconds": 9.300689572002739,
+              "gpu_allocator": {
+                "current": 6993408,
+                "peak": 449826560
+              },
+              "order_augmentation_sha256": "bb0df0e34483b1e0ebb3f51b1bc73caf095e1649d8c61823de6710700a3c531e",
+              "checkpoint": "epoch-02.weights.h5",
+              "checkpoint_sha256": "2a54923c7548e8d8d3559b38057f4996b547b92c04b991b047b81a579707ebb4",
+              "metrics": {
+                "total_mae_per_image": 5.325,
+                "mean_abs_error_per_image_class": 0.8935714285714286,
+                "mean_abs_error_per_image_class_region": 0.3202380952380952,
+                "exact_total_images": 13,
+                "objects_predicted": 726,
+                "target_objects": 3905,
+                "centroid_matches": 171,
+                "centroid_precision": 0.23553719008264462,
+                "centroid_recall": 0.04379001280409731,
+                "centroid_f1": 0.0738501403584539,
+                "matched_centroid_mean_distance_input_px": 4.931733420132881,
+                "matched_location_accuracy": 0.9473684210526315,
+                "location_recall_all_ground_truth": 0.04148527528809219,
+                "map50": 0.018440970997961662,
+                "threshold": 0.65,
+                "list_exact_match": 0.0016666666666666668
+              }
+            },
+            {
+              "epoch": 3,
+              "warm": false,
+              "lr": 0.0007,
+              "loss": 4.5987546318455745,
+              "steps": 38,
+              "seconds": 6.804989992000628,
+              "images_per_sec": 705.3647405275357,
+              "dev_seconds": 9.494018803990912,
+              "gpu_allocator": {
+                "current": 8216320,
+                "peak": 763210752
+              },
+              "order_augmentation_sha256": "ac527a865772023e95519475d6bec64e9ca19d5be5a43e3c2328fe599b3b8637",
+              "checkpoint": "epoch-03.weights.h5",
+              "checkpoint_sha256": "57082da9474c4c8e7887086d703faeb51445822895b2c7e0b961611591f2443e",
+              "metrics": {
+                "total_mae_per_image": 5.818333333333333,
+                "mean_abs_error_per_image_class": 0.8802380952380953,
+                "mean_abs_error_per_image_class_region": 0.2976984126984127,
+                "exact_total_images": 3,
+                "objects_predicted": 418,
+                "target_objects": 3905,
+                "centroid_matches": 219,
+                "centroid_precision": 0.5239234449760766,
+                "centroid_recall": 0.05608194622279129,
+                "centroid_f1": 0.10131852879944483,
+                "matched_centroid_mean_distance_input_px": 4.745082395604153,
+                "matched_location_accuracy": 0.9680365296803652,
+                "location_recall_all_ground_truth": 0.05428937259923176,
+                "map50": 0.07992600648552786,
+                "threshold": 0.65,
+                "list_exact_match": 0.0
+              }
+            },
+            {
+              "epoch": 4,
+              "warm": false,
+              "lr": 0.00041299999999999996,
+              "loss": 4.062338044768886,
+              "steps": 38,
+              "seconds": 1.9018268389627337,
+              "images_per_sec": 2523.889084780161,
+              "dev_seconds": 9.312526131980121,
+              "gpu_allocator": {
+                "current": 8216576,
+                "peak": 763210752
+              },
+              "order_augmentation_sha256": "1c484cc3463ae0221ee74405ba9e972f0fcfa7ff55afc20b0d2aa2bb5bfa249a",
+              "checkpoint": "epoch-04.weights.h5",
+              "checkpoint_sha256": "506c8784ebc7b12e34bdf283ea9bd247a8348ee0ddd633474721595f89360fab",
+              "metrics": {
+                "total_mae_per_image": 5.5616666666666665,
+                "mean_abs_error_per_image_class": 0.865,
+                "mean_abs_error_per_image_class_region": 0.2930952380952381,
+                "exact_total_images": 4,
+                "objects_predicted": 570,
+                "target_objects": 3905,
+                "centroid_matches": 336,
+                "centroid_precision": 0.5894736842105263,
+                "centroid_recall": 0.08604353393085787,
+                "centroid_f1": 0.15016759776536312,
+                "matched_centroid_mean_distance_input_px": 4.3576285223913525,
+                "matched_location_accuracy": 0.9702380952380952,
+                "location_recall_all_ground_truth": 0.08348271446862997,
+                "map50": 0.12463058908371497,
+                "threshold": 0.65,
+                "list_exact_match": 0.0
+              }
+            },
+            {
+              "epoch": 5,
+              "warm": false,
+              "lr": 0.000126,
+              "loss": 3.881031713987652,
+              "steps": 38,
+              "seconds": 1.8593130150111392,
+              "images_per_sec": 2581.5986664145644,
+              "dev_seconds": 9.110612763965037,
+              "gpu_allocator": {
+                "current": 8216832,
+                "peak": 763210752
+              },
+              "order_augmentation_sha256": "e03ad93c7ec745d4b959cba1634c6ac716482d36ca5fff83455c63d19496deb5",
+              "checkpoint": "epoch-05.weights.h5",
+              "checkpoint_sha256": "6f27fab849d18fd6007b56786c5e103319c575c66200a244cca357c05a350fc9",
+              "metrics": {
+                "total_mae_per_image": 5.19,
+                "mean_abs_error_per_image_class": 0.8438095238095238,
+                "mean_abs_error_per_image_class_region": 0.2877777777777778,
+                "exact_total_images": 10,
+                "objects_predicted": 795,
+                "target_objects": 3905,
+                "centroid_matches": 472,
+                "centroid_precision": 0.5937106918238994,
+                "centroid_recall": 0.12087067861715749,
+                "centroid_f1": 0.20085106382978724,
+                "matched_centroid_mean_distance_input_px": 4.207286636897509,
+                "matched_location_accuracy": 0.9703389830508474,
+                "location_recall_all_ground_truth": 0.11728553137003841,
+                "map50": 0.13509256949394438,
+                "threshold": 0.55,
+                "list_exact_match": 0.0
+              }
+            }
+          ],
+          "initial_weights_sha256": "085481310a8cb64ed325c7e4e33fe05e5fd3c13f4df4ded8deecaabe5d30325b",
+          "tensorflow": "2.19.0",
+          "devices": [
+            "/job:localhost/replica:0/task:0/device:GPU:0",
+            "/job:localhost/replica:0/task:0/device:GPU:0"
+          ],
+          "wall_seconds": 78.06805629498558,
+          "host_peak_rss_kib": 2235076,
+          "record": "bbox/0.0007/trial.json"
+        },
+        {
+          "status": "complete",
+          "model": "bbox",
+          "batch": 128,
+          "seed": 20261121,
+          "limit_mib": 6144,
+          "warm_lr": 0.002,
+          "fine_lr": 0.00035,
+          "train": 4800,
+          "dev": 600,
+          "centroid_radius": 8.0,
+          "split_sha256": "52df45d65c5b61ec59ebd1c38c34da586108d6a77a6e7cc69c6686a3d4279ef1",
+          "h5_sha256": "5c9415fd2486b2d10cd66a8406449fe72163597c085fba245d6e3107be0a564b",
+          "epochs": [
+            {
+              "epoch": 1,
+              "warm": true,
+              "lr": 0.002,
+              "loss": 9.19977707611887,
+              "steps": 38,
+              "seconds": 6.012321700050961,
+              "images_per_sec": 798.3604736185881,
+              "dev_seconds": 10.287378876004368,
+              "gpu_allocator": {
+                "current": 6993408,
+                "peak": 449826816
+              },
+              "order_augmentation_sha256": "d79d884ab3dcedfb8ddedcddf210087a52119551c978294721cd08d00044ba23",
+              "checkpoint": "epoch-01.weights.h5",
+              "checkpoint_sha256": "cfdea45cb02c278624438762dd410a6ec7c500967af6e11ec2751fc71be904ab",
+              "metrics": {
+                "total_mae_per_image": 5.263333333333334,
+                "mean_abs_error_per_image_class": 0.8942857142857142,
+                "mean_abs_error_per_image_class_region": 0.32936507936507936,
+                "exact_total_images": 12,
+                "objects_predicted": 773,
+                "target_objects": 3905,
+                "centroid_matches": 66,
+                "centroid_precision": 0.08538163001293661,
+                "centroid_recall": 0.016901408450704224,
+                "centroid_f1": 0.02821718683197948,
+                "matched_centroid_mean_distance_input_px": 5.309399661421842,
+                "matched_location_accuracy": 0.9545454545454546,
+                "location_recall_all_ground_truth": 0.016133162612035852,
+                "map50": 0.0031043269175770605,
+                "threshold": 0.7,
+                "list_exact_match": 0.0
+              }
+            },
+            {
+              "epoch": 2,
+              "warm": true,
+              "lr": 0.002,
+              "loss": 5.924572693674188,
+              "steps": 38,
+              "seconds": 1.9539317209855653,
+              "images_per_sec": 2456.585329183803,
+              "dev_seconds": 9.412613416963723,
+              "gpu_allocator": {
+                "current": 6993408,
+                "peak": 449826816
+              },
+              "order_augmentation_sha256": "bb0df0e34483b1e0ebb3f51b1bc73caf095e1649d8c61823de6710700a3c531e",
+              "checkpoint": "epoch-02.weights.h5",
+              "checkpoint_sha256": "6ff44b937b56ca45a9fabc4b160b70f8ef9e05bb49fe61eb11766b03c82d671d",
+              "metrics": {
+                "total_mae_per_image": 5.325,
+                "mean_abs_error_per_image_class": 0.8935714285714286,
+                "mean_abs_error_per_image_class_region": 0.3202380952380952,
+                "exact_total_images": 13,
+                "objects_predicted": 726,
+                "target_objects": 3905,
+                "centroid_matches": 171,
+                "centroid_precision": 0.23553719008264462,
+                "centroid_recall": 0.04379001280409731,
+                "centroid_f1": 0.0738501403584539,
+                "matched_centroid_mean_distance_input_px": 4.931749783033619,
+                "matched_location_accuracy": 0.9473684210526315,
+                "location_recall_all_ground_truth": 0.04148527528809219,
+                "map50": 0.018441034278206446,
+                "threshold": 0.65,
+                "list_exact_match": 0.0016666666666666668
+              }
+            },
+            {
+              "epoch": 3,
+              "warm": false,
+              "lr": 0.00035,
+              "loss": 4.708576177295885,
+              "steps": 38,
+              "seconds": 6.822114793001674,
+              "images_per_sec": 703.5941413539364,
+              "dev_seconds": 9.925055424973834,
+              "gpu_allocator": {
+                "current": 8212480,
+                "peak": 765655040
+              },
+              "order_augmentation_sha256": "ac527a865772023e95519475d6bec64e9ca19d5be5a43e3c2328fe599b3b8637",
+              "checkpoint": "epoch-03.weights.h5",
+              "checkpoint_sha256": "216276b1f9e8c184c4fdb17446ed305f7fd854c2a82dd8656908c491846c9bab",
+              "metrics": {
+                "total_mae_per_image": 5.593333333333334,
+                "mean_abs_error_per_image_class": 0.8828571428571429,
+                "mean_abs_error_per_image_class_region": 0.3011111111111111,
+                "exact_total_images": 5,
+                "objects_predicted": 553,
+                "target_objects": 3905,
+                "centroid_matches": 232,
+                "centroid_precision": 0.41952983725135623,
+                "centroid_recall": 0.05941101152368758,
+                "centroid_f1": 0.10408254822790489,
+                "matched_centroid_mean_distance_input_px": 4.709856330530068,
+                "matched_location_accuracy": 0.978448275862069,
+                "location_recall_all_ground_truth": 0.05813060179257362,
+                "map50": 0.061901599506852686,
+                "threshold": 0.55,
+                "list_exact_match": 0.0
+              }
+            },
+            {
+              "epoch": 4,
+              "warm": false,
+              "lr": 0.00020649999999999998,
+              "loss": 4.264203811946668,
+              "steps": 38,
+              "seconds": 1.8457800470059738,
+              "images_per_sec": 2600.526540410947,
+              "dev_seconds": 9.65613450598903,
+              "gpu_allocator": {
+                "current": 8212736,
+                "peak": 765655040
+              },
+              "order_augmentation_sha256": "1c484cc3463ae0221ee74405ba9e972f0fcfa7ff55afc20b0d2aa2bb5bfa249a",
+              "checkpoint": "epoch-04.weights.h5",
+              "checkpoint_sha256": "3b0d6aaf0849f50c533a4ae3f9ab45cd34f6551aa075a15b56c27c804145b289",
+              "metrics": {
+                "total_mae_per_image": 5.598333333333334,
+                "mean_abs_error_per_image_class": 0.8726190476190476,
+                "mean_abs_error_per_image_class_region": 0.298015873015873,
+                "exact_total_images": 5,
+                "objects_predicted": 548,
+                "target_objects": 3905,
+                "centroid_matches": 268,
+                "centroid_precision": 0.48905109489051096,
+                "centroid_recall": 0.06862996158770807,
+                "centroid_f1": 0.12036829103974848,
+                "matched_centroid_mean_distance_input_px": 4.46178916384274,
+                "matched_location_accuracy": 0.9813432835820896,
+                "location_recall_all_ground_truth": 0.06734955185659411,
+                "map50": 0.08465952921882565,
+                "threshold": 0.55,
+                "list_exact_match": 0.0
+              }
+            },
+            {
+              "epoch": 5,
+              "warm": false,
+              "lr": 6.3e-05,
+              "loss": 4.12289645797328,
+              "steps": 38,
+              "seconds": 1.814704051008448,
+              "images_per_sec": 2645.059395405325,
+              "dev_seconds": 9.65803763299482,
+              "gpu_allocator": {
+                "current": 8212992,
+                "peak": 765655040
+              },
+              "order_augmentation_sha256": "e03ad93c7ec745d4b959cba1634c6ac716482d36ca5fff83455c63d19496deb5",
+              "checkpoint": "epoch-05.weights.h5",
+              "checkpoint_sha256": "911b70acaf309c7761f2c4ccd8e824df0c3982c029c4102750a274f6e3cc2280",
+              "metrics": {
+                "total_mae_per_image": 5.413333333333333,
+                "mean_abs_error_per_image_class": 0.8647619047619047,
+                "mean_abs_error_per_image_class_region": 0.2957142857142857,
+                "exact_total_images": 5,
+                "objects_predicted": 661,
+                "target_objects": 3905,
+                "centroid_matches": 337,
+                "centroid_precision": 0.5098335854765507,
+                "centroid_recall": 0.08629961587708067,
+                "centroid_f1": 0.14761279018834866,
+                "matched_centroid_mean_distance_input_px": 4.5393931255123094,
+                "matched_location_accuracy": 0.973293768545994,
+                "location_recall_all_ground_truth": 0.08399487836107554,
+                "map50": 0.09737367959041761,
+                "threshold": 0.55,
+                "list_exact_match": 0.0
+              }
+            }
+          ],
+          "initial_weights_sha256": "085481310a8cb64ed325c7e4e33fe05e5fd3c13f4df4ded8deecaabe5d30325b",
+          "tensorflow": "2.19.0",
+          "devices": [
+            "/job:localhost/replica:0/task:0/device:GPU:0",
+            "/job:localhost/replica:0/task:0/device:GPU:0"
+          ],
+          "wall_seconds": 82.31060742400587,
+          "host_peak_rss_kib": 2253920,
+          "record": "bbox/0.00035/trial.json"
+        }
+      ]
+    },
+    "fomo": {
+      "benchmark": [
+        {
+          "model": "fomo",
+          "batch": 128,
+          "devices": [
+            "/job:localhost/replica:0/task:0/device:GPU:0"
+          ],
+          "warmup_steps": 5,
+          "timed_steps": 20,
+          "seconds": 0.5958639630116522,
+          "images_per_sec": 4296.28263985137,
+          "gpu_allocator": {
+            "current": 10632704,
+            "peak": 1123882752
+          },
+          "host_peak_rss_kib": 1602980
+        },
+        {
+          "model": "fomo",
+          "batch": 24,
+          "devices": [
+            "/job:localhost/replica:0/task:0/device:GPU:0"
+          ],
+          "warmup_steps": 5,
+          "timed_steps": 20,
+          "seconds": 0.17484474601224065,
+          "images_per_sec": 2745.2926721995746,
+          "gpu_allocator": {
+            "current": 10632704,
+            "peak": 304795904
+          },
+          "host_peak_rss_kib": 1549408
+        },
+        {
+          "model": "fomo",
+          "batch": 64,
+          "devices": [
+            "/job:localhost/replica:0/task:0/device:GPU:0"
+          ],
+          "warmup_steps": 5,
+          "timed_steps": 20,
+          "seconds": 0.3273471880238503,
+          "images_per_sec": 3910.2214615839007,
+          "gpu_allocator": {
+            "current": 10632704,
+            "peak": 620156672
+          },
+          "host_peak_rss_kib": 1561536
+        }
+      ],
+      "batch": 128,
+      "metric": "centroid_f1",
+      "selected_lr": 0.0008,
+      "delta_vs_baseline": 0.023557532964735728,
+      "ranked_trials": [
+        {
+          "status": "complete",
+          "model": "fomo",
+          "batch": 128,
+          "seed": 20261121,
+          "limit_mib": 6144,
+          "warm_lr": 0.001,
+          "fine_lr": 0.0008,
+          "train": 4800,
+          "dev": 600,
+          "centroid_radius": 8.0,
+          "split_sha256": "52df45d65c5b61ec59ebd1c38c34da586108d6a77a6e7cc69c6686a3d4279ef1",
+          "h5_sha256": "31150c34687a0e3f78a2bd0a8009ac321b966d10f3b184be4ff34c752f9dbe7f",
+          "epochs": [
+            {
+              "epoch": 1,
+              "warm": true,
+              "lr": 0.001,
+              "loss": 0.9379006953615892,
+              "steps": 38,
+              "seconds": 3.268161245039664,
+              "images_per_sec": 1468.715782394557,
+              "dev_seconds": 2.083896078984253,
+              "gpu_allocator": {
+                "current": 10095872,
+                "peak": 804950528
+              },
+              "order_augmentation_sha256": "d79d884ab3dcedfb8ddedcddf210087a52119551c978294721cd08d00044ba23",
+              "checkpoint": "epoch-01.weights.h5",
+              "checkpoint_sha256": "215577d627d0d36dac59bac786e95facbf3220ea083c1d2075bceddd8600b95b",
+              "metrics": {
+                "total_mae_per_image": 1.96,
+                "mean_abs_error_per_image_class": 0.6714285714285714,
+                "mean_abs_error_per_image_class_region": 0.2796825396825397,
+                "exact_total_images": 123,
+                "objects_predicted": 4767,
+                "target_objects": 3905,
+                "centroid_matches": 2189,
+                "centroid_precision": 0.4591986574365429,
+                "centroid_recall": 0.5605633802816902,
+                "centroid_f1": 0.5048431734317343,
+                "matched_centroid_mean_distance_input_px": 3.6059137863274544,
+                "matched_location_accuracy": 0.9849246231155779,
+                "location_recall_all_ground_truth": 0.5521126760563381,
+                "list_exact_n": 13,
+                "list_exact_match": 0.021666666666666667,
+                "threshold": 0.3
+              }
+            },
+            {
+              "epoch": 2,
+              "warm": true,
+              "lr": 0.001,
+              "loss": 0.5429803744742745,
+              "steps": 38,
+              "seconds": 1.688474436989054,
+              "images_per_sec": 2842.802884572849,
+              "dev_seconds": 1.878826892003417,
+              "gpu_allocator": {
+                "current": 10095872,
+                "peak": 804950528
+              },
+              "order_augmentation_sha256": "bb0df0e34483b1e0ebb3f51b1bc73caf095e1649d8c61823de6710700a3c531e",
+              "checkpoint": "epoch-02.weights.h5",
+              "checkpoint_sha256": "9778bdf1c63937a50e1da2e1224ae4aaa5d6c1ed9cefb23d253343034f415730",
+              "metrics": {
+                "total_mae_per_image": 1.5683333333333334,
+                "mean_abs_error_per_image_class": 0.5697619047619048,
+                "mean_abs_error_per_image_class_region": 0.23484126984126985,
+                "exact_total_images": 116,
+                "objects_predicted": 4140,
+                "target_objects": 3905,
+                "centroid_matches": 2260,
+                "centroid_precision": 0.5458937198067633,
+                "centroid_recall": 0.5787451984635084,
+                "centroid_f1": 0.5618396519577378,
+                "matched_centroid_mean_distance_input_px": 3.4626987353483187,
+                "matched_location_accuracy": 0.9876106194690265,
+                "location_recall_all_ground_truth": 0.5715749039692701,
+                "list_exact_n": 16,
+                "list_exact_match": 0.02666666666666667,
+                "threshold": 0.4
+              }
+            },
+            {
+              "epoch": 3,
+              "warm": false,
+              "lr": 0.0008,
+              "loss": 0.40904177176324946,
+              "steps": 38,
+              "seconds": 4.023320036998484,
+              "images_per_sec": 1193.044539300667,
+              "dev_seconds": 1.8767433969769627,
+              "gpu_allocator": {
+                "current": 10834432,
+                "peak": 1124081920
+              },
+              "order_augmentation_sha256": "ac527a865772023e95519475d6bec64e9ca19d5be5a43e3c2328fe599b3b8637",
+              "checkpoint": "epoch-03.weights.h5",
+              "checkpoint_sha256": "526ab1a3d1d1011e8077b19d0a2775f5fc4554e4337a6281e5dcd889042daa37",
+              "metrics": {
+                "total_mae_per_image": 1.19,
+                "mean_abs_error_per_image_class": 0.3933333333333333,
+                "mean_abs_error_per_image_class_region": 0.1568253968253968,
+                "exact_total_images": 173,
+                "objects_predicted": 3521,
+                "target_objects": 3905,
+                "centroid_matches": 2621,
+                "centroid_precision": 0.7443907980687304,
+                "centroid_recall": 0.671190781049936,
+                "centroid_f1": 0.7058981955292216,
+                "matched_centroid_mean_distance_input_px": 2.804828683188346,
+                "matched_location_accuracy": 0.9908431896222816,
+                "location_recall_all_ground_truth": 0.665044814340589,
+                "list_exact_n": 51,
+                "list_exact_match": 0.085,
+                "threshold": 0.45
+              }
+            },
+            {
+              "epoch": 4,
+              "warm": false,
+              "lr": 0.0008,
+              "loss": 0.30381793254300166,
+              "steps": 38,
+              "seconds": 2.1399232809781097,
+              "images_per_sec": 2243.0710683263515,
+              "dev_seconds": 1.9564024729770608,
+              "gpu_allocator": {
+                "current": 10834432,
+                "peak": 1124081920
+              },
+              "order_augmentation_sha256": "1c484cc3463ae0221ee74405ba9e972f0fcfa7ff55afc20b0d2aa2bb5bfa249a",
+              "checkpoint": "epoch-04.weights.h5",
+              "checkpoint_sha256": "4e3cd2a9ee17d3cdf21aa935762bd8ebe70d5c7e47fa5d416e3c5459428bd269",
+              "metrics": {
+                "total_mae_per_image": 1.0733333333333333,
+                "mean_abs_error_per_image_class": 0.3738095238095238,
+                "mean_abs_error_per_image_class_region": 0.14523809523809525,
+                "exact_total_images": 192,
+                "objects_predicted": 3945,
+                "target_objects": 3905,
+                "centroid_matches": 2940,
+                "centroid_precision": 0.7452471482889734,
+                "centroid_recall": 0.7528809218950064,
+                "centroid_f1": 0.7490445859872611,
+                "matched_centroid_mean_distance_input_px": 2.691497474548862,
+                "matched_location_accuracy": 0.9884353741496599,
+                "location_recall_all_ground_truth": 0.7441741357234315,
+                "list_exact_n": 74,
+                "list_exact_match": 0.12333333333333334,
+                "threshold": 0.45
+              }
+            },
+            {
+              "epoch": 5,
+              "warm": false,
+              "lr": 0.0008,
+              "loss": 0.2604319021890038,
+              "steps": 38,
+              "seconds": 2.1409864319721237,
+              "images_per_sec": 2241.9572250995457,
+              "dev_seconds": 1.908916121989023,
+              "gpu_allocator": {
+                "current": 10834432,
+                "peak": 1124081920
+              },
+              "order_augmentation_sha256": "e03ad93c7ec745d4b959cba1634c6ac716482d36ca5fff83455c63d19496deb5",
+              "checkpoint": "epoch-05.weights.h5",
+              "checkpoint_sha256": "30ed360db6d954a3650960f9aea3dd778a7766dbc19e92843b3288fdf6a81bd2",
+              "metrics": {
+                "total_mae_per_image": 0.9966666666666667,
+                "mean_abs_error_per_image_class": 0.310952380952381,
+                "mean_abs_error_per_image_class_region": 0.12333333333333334,
+                "exact_total_images": 211,
+                "objects_predicted": 3753,
+                "target_objects": 3905,
+                "centroid_matches": 2992,
+                "centroid_precision": 0.7972288835598188,
+                "centroid_recall": 0.7661971830985915,
+                "centroid_f1": 0.7814050665970227,
+                "matched_centroid_mean_distance_input_px": 2.666873425396552,
+                "matched_location_accuracy": 0.9879679144385026,
+                "location_recall_all_ground_truth": 0.756978233034571,
+                "list_exact_n": 100,
+                "list_exact_match": 0.16666666666666666,
+                "threshold": 0.5
+              }
+            }
+          ],
+          "initial_weights_sha256": "540dbfc151522a1427c791941207ecfa9fbac207699592d99f522fc1c136e892",
+          "tensorflow": "2.19.0",
+          "devices": [
+            "/job:localhost/replica:0/task:0/device:GPU:0"
+          ],
+          "wall_seconds": 33.910921611997765,
+          "host_peak_rss_kib": 1933244,
+          "record": "fomo/0.0008/trial.json"
+        },
+        {
+          "status": "complete",
+          "model": "fomo",
+          "batch": 128,
+          "seed": 20261121,
+          "limit_mib": 6144,
+          "warm_lr": 0.001,
+          "fine_lr": 0.0004,
+          "train": 4800,
+          "dev": 600,
+          "centroid_radius": 8.0,
+          "split_sha256": "52df45d65c5b61ec59ebd1c38c34da586108d6a77a6e7cc69c6686a3d4279ef1",
+          "h5_sha256": "31150c34687a0e3f78a2bd0a8009ac321b966d10f3b184be4ff34c752f9dbe7f",
+          "epochs": [
+            {
+              "epoch": 1,
+              "warm": true,
+              "lr": 0.001,
+              "loss": 0.9379007016357622,
+              "steps": 38,
+              "seconds": 3.271551946992986,
+              "images_per_sec": 1467.1935759454689,
+              "dev_seconds": 1.996092883986421,
+              "gpu_allocator": {
+                "current": 10095872,
+                "peak": 805049088
+              },
+              "order_augmentation_sha256": "d79d884ab3dcedfb8ddedcddf210087a52119551c978294721cd08d00044ba23",
+              "checkpoint": "epoch-01.weights.h5",
+              "checkpoint_sha256": "1c6e2abdbd942952907b730d38dc28616040b1840f632dd07990879dd739349c",
+              "metrics": {
+                "total_mae_per_image": 1.96,
+                "mean_abs_error_per_image_class": 0.6714285714285714,
+                "mean_abs_error_per_image_class_region": 0.2796825396825397,
+                "exact_total_images": 123,
+                "objects_predicted": 4767,
+                "target_objects": 3905,
+                "centroid_matches": 2189,
+                "centroid_precision": 0.4591986574365429,
+                "centroid_recall": 0.5605633802816902,
+                "centroid_f1": 0.5048431734317343,
+                "matched_centroid_mean_distance_input_px": 3.6059137863274544,
+                "matched_location_accuracy": 0.9849246231155779,
+                "location_recall_all_ground_truth": 0.5521126760563381,
+                "list_exact_n": 13,
+                "list_exact_match": 0.021666666666666667,
+                "threshold": 0.3
+              }
+            },
+            {
+              "epoch": 2,
+              "warm": true,
+              "lr": 0.001,
+              "loss": 0.5429803791799044,
+              "steps": 38,
+              "seconds": 1.7178496309788898,
+              "images_per_sec": 2794.1910126701805,
+              "dev_seconds": 1.879450068983715,
+              "gpu_allocator": {
+                "current": 10095872,
+                "peak": 805049088
+              },
+              "order_augmentation_sha256": "bb0df0e34483b1e0ebb3f51b1bc73caf095e1649d8c61823de6710700a3c531e",
+              "checkpoint": "epoch-02.weights.h5",
+              "checkpoint_sha256": "dfbabff77d2472b1746ff84736d701ea04798ec866979b9345825022f983a5db",
+              "metrics": {
+                "total_mae_per_image": 1.5683333333333334,
+                "mean_abs_error_per_image_class": 0.5697619047619048,
+                "mean_abs_error_per_image_class_region": 0.23484126984126985,
+                "exact_total_images": 116,
+                "objects_predicted": 4140,
+                "target_objects": 3905,
+                "centroid_matches": 2260,
+                "centroid_precision": 0.5458937198067633,
+                "centroid_recall": 0.5787451984635084,
+                "centroid_f1": 0.5618396519577378,
+                "matched_centroid_mean_distance_input_px": 3.4626987353483187,
+                "matched_location_accuracy": 0.9876106194690265,
+                "location_recall_all_ground_truth": 0.5715749039692701,
+                "list_exact_n": 16,
+                "list_exact_match": 0.02666666666666667,
+                "threshold": 0.4
+              }
+            },
+            {
+              "epoch": 3,
+              "warm": false,
+              "lr": 0.0004,
+              "loss": 0.41594650635593816,
+              "steps": 38,
+              "seconds": 3.7688900100183673,
+              "images_per_sec": 1273.58452680783,
+              "dev_seconds": 1.8954936690279283,
+              "gpu_allocator": {
+                "current": 10834432,
+                "peak": 1124081920
+              },
+              "order_augmentation_sha256": "ac527a865772023e95519475d6bec64e9ca19d5be5a43e3c2328fe599b3b8637",
+              "checkpoint": "epoch-03.weights.h5",
+              "checkpoint_sha256": "3e94a39f09b60b0debc5d3422f635ac092be6039ee0b9863d3be0665aac306a1",
+              "metrics": {
+                "total_mae_per_image": 1.165,
+                "mean_abs_error_per_image_class": 0.4288095238095238,
+                "mean_abs_error_per_image_class_region": 0.1734126984126984,
+                "exact_total_images": 179,
+                "objects_predicted": 3856,
+                "target_objects": 3905,
+                "centroid_matches": 2639,
+                "centroid_precision": 0.6843879668049793,
+                "centroid_recall": 0.6758002560819463,
+                "centroid_f1": 0.6800670016750419,
+                "matched_centroid_mean_distance_input_px": 2.8319275454050126,
+                "matched_location_accuracy": 0.991284577491474,
+                "location_recall_all_ground_truth": 0.669910371318822,
+                "list_exact_n": 56,
+                "list_exact_match": 0.09333333333333334,
+                "threshold": 0.4
+              }
+            },
+            {
+              "epoch": 4,
+              "warm": false,
+              "lr": 0.0004,
+              "loss": 0.3322221809311917,
+              "steps": 38,
+              "seconds": 1.7822220659581944,
+              "images_per_sec": 2693.2670690615237,
+              "dev_seconds": 2.003522264014464,
+              "gpu_allocator": {
+                "current": 10834432,
+                "peak": 1124081920
+              },
+              "order_augmentation_sha256": "1c484cc3463ae0221ee74405ba9e972f0fcfa7ff55afc20b0d2aa2bb5bfa249a",
+              "checkpoint": "epoch-04.weights.h5",
+              "checkpoint_sha256": "d0fed2eb7b963e654ca41c3c6d87cf657eec74ad79dc6dedb374840b04dee3cb",
+              "metrics": {
+                "total_mae_per_image": 1.09,
+                "mean_abs_error_per_image_class": 0.37761904761904763,
+                "mean_abs_error_per_image_class_region": 0.14793650793650795,
+                "exact_total_images": 198,
+                "objects_predicted": 3803,
+                "target_objects": 3905,
+                "centroid_matches": 2811,
+                "centroid_precision": 0.739153300026295,
+                "centroid_recall": 0.7198463508322663,
+                "centroid_f1": 0.7293720809548521,
+                "matched_centroid_mean_distance_input_px": 2.725888408680298,
+                "matched_location_accuracy": 0.9900391319815013,
+                "location_recall_all_ground_truth": 0.7126760563380282,
+                "list_exact_n": 77,
+                "list_exact_match": 0.12833333333333333,
+                "threshold": 0.45
+              }
+            },
+            {
+              "epoch": 5,
+              "warm": false,
+              "lr": 0.0004,
+              "loss": 0.2897601621715646,
+              "steps": 38,
+              "seconds": 1.849962754000444,
+              "images_per_sec": 2594.646832548526,
+              "dev_seconds": 1.9483573639881797,
+              "gpu_allocator": {
+                "current": 10834432,
+                "peak": 1124081920
+              },
+              "order_augmentation_sha256": "e03ad93c7ec745d4b959cba1634c6ac716482d36ca5fff83455c63d19496deb5",
+              "checkpoint": "epoch-05.weights.h5",
+              "checkpoint_sha256": "cbf5e8f6e3757e2b2ba0df4912d92348012e9061bd6a38db8fffecbd80a3caf3",
+              "metrics": {
+                "total_mae_per_image": 1.0566666666666666,
+                "mean_abs_error_per_image_class": 0.33714285714285713,
+                "mean_abs_error_per_image_class_region": 0.1326984126984127,
+                "exact_total_images": 206,
+                "objects_predicted": 3677,
+                "target_objects": 3905,
+                "centroid_matches": 2873,
+                "centroid_precision": 0.7813434865379385,
+                "centroid_recall": 0.7357234314980794,
+                "centroid_f1": 0.757847533632287,
+                "matched_centroid_mean_distance_input_px": 2.69609977092885,
+                "matched_location_accuracy": 0.9899060215802298,
+                "location_recall_all_ground_truth": 0.7282970550576184,
+                "list_exact_n": 88,
+                "list_exact_match": 0.14666666666666667,
+                "threshold": 0.5
+              }
+            }
+          ],
+          "initial_weights_sha256": "540dbfc151522a1427c791941207ecfa9fbac207699592d99f522fc1c136e892",
+          "tensorflow": "2.19.0",
+          "devices": [
+            "/job:localhost/replica:0/task:0/device:GPU:0"
+          ],
+          "wall_seconds": 32.779765968967695,
+          "host_peak_rss_kib": 1895844,
+          "record": "fomo/0.0004/trial.json"
+        },
+        {
+          "status": "complete",
+          "model": "fomo",
+          "batch": 128,
+          "seed": 20261121,
+          "limit_mib": 6144,
+          "warm_lr": 0.001,
+          "fine_lr": 0.0002,
+          "train": 4800,
+          "dev": 600,
+          "centroid_radius": 8.0,
+          "split_sha256": "52df45d65c5b61ec59ebd1c38c34da586108d6a77a6e7cc69c6686a3d4279ef1",
+          "h5_sha256": "31150c34687a0e3f78a2bd0a8009ac321b966d10f3b184be4ff34c752f9dbe7f",
+          "epochs": [
+            {
+              "epoch": 1,
+              "warm": true,
+              "lr": 0.001,
+              "loss": 0.9379006969301324,
+              "steps": 38,
+              "seconds": 3.3608239609748125,
+              "images_per_sec": 1428.2211909152636,
+              "dev_seconds": 2.0214015140081756,
+              "gpu_allocator": {
+                "current": 10095872,
+                "peak": 805097216
+              },
+              "order_augmentation_sha256": "d79d884ab3dcedfb8ddedcddf210087a52119551c978294721cd08d00044ba23",
+              "checkpoint": "epoch-01.weights.h5",
+              "checkpoint_sha256": "5047186ac68dfcb8e44b5c2bfd7354929970eb096d7f4c4164697d8928f2ff19",
+              "metrics": {
+                "total_mae_per_image": 1.96,
+                "mean_abs_error_per_image_class": 0.6714285714285714,
+                "mean_abs_error_per_image_class_region": 0.2796825396825397,
+                "exact_total_images": 123,
+                "objects_predicted": 4767,
+                "target_objects": 3905,
+                "centroid_matches": 2189,
+                "centroid_precision": 0.4591986574365429,
+                "centroid_recall": 0.5605633802816902,
+                "centroid_f1": 0.5048431734317343,
+                "matched_centroid_mean_distance_input_px": 3.6059137863274544,
+                "matched_location_accuracy": 0.9849246231155779,
+                "location_recall_all_ground_truth": 0.5521126760563381,
+                "list_exact_n": 13,
+                "list_exact_match": 0.021666666666666667,
+                "threshold": 0.3
+              }
+            },
+            {
+              "epoch": 2,
+              "warm": true,
+              "lr": 0.001,
+              "loss": 0.5429803776113611,
+              "steps": 38,
+              "seconds": 1.6655046890373342,
+              "images_per_sec": 2882.0092981992216,
+              "dev_seconds": 1.7720181600307114,
+              "gpu_allocator": {
+                "current": 10095872,
+                "peak": 805097216
+              },
+              "order_augmentation_sha256": "bb0df0e34483b1e0ebb3f51b1bc73caf095e1649d8c61823de6710700a3c531e",
+              "checkpoint": "epoch-02.weights.h5",
+              "checkpoint_sha256": "2494a518c03f07418bcdd295f90d9aa2a448a240822cc75562eab09e2e73e5ab",
+              "metrics": {
+                "total_mae_per_image": 1.5683333333333334,
+                "mean_abs_error_per_image_class": 0.5697619047619048,
+                "mean_abs_error_per_image_class_region": 0.23484126984126985,
+                "exact_total_images": 116,
+                "objects_predicted": 4140,
+                "target_objects": 3905,
+                "centroid_matches": 2260,
+                "centroid_precision": 0.5458937198067633,
+                "centroid_recall": 0.5787451984635084,
+                "centroid_f1": 0.5618396519577378,
+                "matched_centroid_mean_distance_input_px": 3.4626987353483187,
+                "matched_location_accuracy": 0.9876106194690265,
+                "location_recall_all_ground_truth": 0.5715749039692701,
+                "list_exact_n": 16,
+                "list_exact_match": 0.02666666666666667,
+                "threshold": 0.4
+              }
+            },
+            {
+              "epoch": 3,
+              "warm": false,
+              "lr": 0.0002,
+              "loss": 0.4380373021489696,
+              "steps": 38,
+              "seconds": 4.057765946956351,
+              "images_per_sec": 1182.9169209723354,
+              "dev_seconds": 1.8644989699823782,
+              "gpu_allocator": {
+                "current": 10834176,
+                "peak": 1124085760
+              },
+              "order_augmentation_sha256": "ac527a865772023e95519475d6bec64e9ca19d5be5a43e3c2328fe599b3b8637",
+              "checkpoint": "epoch-03.weights.h5",
+              "checkpoint_sha256": "fc0d658b612f10045411bb8a452ab36e74cb60f068038f368847d7cace74528b",
+              "metrics": {
+                "total_mae_per_image": 1.2766666666666666,
+                "mean_abs_error_per_image_class": 0.4638095238095238,
+                "mean_abs_error_per_image_class_region": 0.1865079365079365,
+                "exact_total_images": 154,
+                "objects_predicted": 3885,
+                "target_objects": 3905,
+                "centroid_matches": 2536,
+                "centroid_precision": 0.6527670527670527,
+                "centroid_recall": 0.6494238156209987,
+                "centroid_f1": 0.6510911424903723,
+                "matched_centroid_mean_distance_input_px": 2.989084384451982,
+                "matched_location_accuracy": 0.9913249211356467,
+                "location_recall_all_ground_truth": 0.6437900128040973,
+                "list_exact_n": 45,
+                "list_exact_match": 0.075,
+                "threshold": 0.4
+              }
+            },
+            {
+              "epoch": 4,
+              "warm": false,
+              "lr": 0.0002,
+              "loss": 0.36943343360173075,
+              "steps": 38,
+              "seconds": 2.2499709100229666,
+              "images_per_sec": 2133.360915297791,
+              "dev_seconds": 1.839225099014584,
+              "gpu_allocator": {
+                "current": 10834176,
+                "peak": 1124085760
+              },
+              "order_augmentation_sha256": "1c484cc3463ae0221ee74405ba9e972f0fcfa7ff55afc20b0d2aa2bb5bfa249a",
+              "checkpoint": "epoch-04.weights.h5",
+              "checkpoint_sha256": "205ab2db200918892696b8bd340ef58884ca210c5c31531266c93c8ef795b89b",
+              "metrics": {
+                "total_mae_per_image": 1.1616666666666666,
+                "mean_abs_error_per_image_class": 0.4369047619047619,
+                "mean_abs_error_per_image_class_region": 0.17436507936507936,
+                "exact_total_images": 192,
+                "objects_predicted": 4032,
+                "target_objects": 3905,
+                "centroid_matches": 2728,
+                "centroid_precision": 0.6765873015873016,
+                "centroid_recall": 0.6985915492957746,
+                "centroid_f1": 0.687413380370417,
+                "matched_centroid_mean_distance_input_px": 2.822286453030583,
+                "matched_location_accuracy": 0.9890029325513197,
+                "location_recall_all_ground_truth": 0.6909090909090909,
+                "list_exact_n": 50,
+                "list_exact_match": 0.08333333333333333,
+                "threshold": 0.4
+              }
+            },
+            {
+              "epoch": 5,
+              "warm": false,
+              "lr": 0.0002,
+              "loss": 0.3309642813707653,
+              "steps": 38,
+              "seconds": 2.193117427988909,
+              "images_per_sec": 2188.665293860532,
+              "dev_seconds": 1.911334169039037,
+              "gpu_allocator": {
+                "current": 10834176,
+                "peak": 1124085760
+              },
+              "order_augmentation_sha256": "e03ad93c7ec745d4b959cba1634c6ac716482d36ca5fff83455c63d19496deb5",
+              "checkpoint": "epoch-05.weights.h5",
+              "checkpoint_sha256": "2bb20e34c5bee6475cb5572305f6e5ec2fb143ca89e3aec99a064ff497bda586",
+              "metrics": {
+                "total_mae_per_image": 1.0966666666666667,
+                "mean_abs_error_per_image_class": 0.3842857142857143,
+                "mean_abs_error_per_image_class_region": 0.15174603174603174,
+                "exact_total_images": 198,
+                "objects_predicted": 3829,
+                "target_objects": 3905,
+                "centroid_matches": 2792,
+                "centroid_precision": 0.7291721075998955,
+                "centroid_recall": 0.7149807938540332,
+                "centroid_f1": 0.722006723558314,
+                "matched_centroid_mean_distance_input_px": 2.769917357610053,
+                "matched_location_accuracy": 0.9914040114613181,
+                "location_recall_all_ground_truth": 0.7088348271446863,
+                "list_exact_n": 67,
+                "list_exact_match": 0.11166666666666666,
+                "threshold": 0.45
+              }
+            }
+          ],
+          "initial_weights_sha256": "540dbfc151522a1427c791941207ecfa9fbac207699592d99f522fc1c136e892",
+          "tensorflow": "2.19.0",
+          "devices": [
+            "/job:localhost/replica:0/task:0/device:GPU:0"
+          ],
+          "wall_seconds": 33.64901230297983,
+          "host_peak_rss_kib": 1916372,
+          "record": "fomo/0.0002/trial.json"
+        }
+      ]
+    }
+  }
+}

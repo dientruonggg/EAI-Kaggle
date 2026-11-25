@@ -1,0 +1,16 @@
+{
+  "model": "fomo",
+  "batch": 64,
+  "devices": [
+    "/job:localhost/replica:0/task:0/device:GPU:0"
+  ],
+  "warmup_steps": 5,
+  "timed_steps": 20,
+  "seconds": 0.3273471880238503,
+  "images_per_sec": 3910.2214615839007,
+  "gpu_allocator": {
+    "current": 10632704,
+    "peak": 620156672
+  },
+  "host_peak_rss_kib": 1561536
+}

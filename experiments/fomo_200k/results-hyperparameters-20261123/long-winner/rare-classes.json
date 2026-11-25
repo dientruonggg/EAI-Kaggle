@@ -1,0 +1,194 @@
+{
+  "0.5": {
+    "box": {
+      "total_mae_per_image": 0.21166666666666667,
+      "mean_abs_error_per_image_class": 0.030238095238095238,
+      "mean_abs_error_per_image_class_region": 0.012777777777777779,
+      "exact_total_images": 480,
+      "objects_predicted": 566,
+      "target_objects": 519,
+      "centroid_matches": 467,
+      "centroid_precision": 0.8250883392226148,
+      "centroid_recall": 0.8998073217726397,
+      "centroid_f1": 0.8608294930875576,
+      "matched_centroid_mean_distance_input_px": 2.791104894432189,
+      "matched_location_accuracy": 0.9721627408993576,
+      "location_recall_all_ground_truth": 0.8747591522157996
+    },
+    "toy_car": {
+      "total_mae_per_image": 0.34,
+      "mean_abs_error_per_image_class": 0.04857142857142857,
+      "mean_abs_error_per_image_class_region": 0.01904761904761905,
+      "exact_total_images": 417,
+      "objects_predicted": 543,
+      "target_objects": 579,
+      "centroid_matches": 437,
+      "centroid_precision": 0.8047882136279927,
+      "centroid_recall": 0.7547495682210709,
+      "centroid_f1": 0.7789661319073083,
+      "matched_centroid_mean_distance_input_px": 2.701104414297121,
+      "matched_location_accuracy": 0.9908466819221968,
+      "location_recall_all_ground_truth": 0.7478411053540587
+    }
+  },
+  "0.6": {
+    "box": {
+      "total_mae_per_image": 0.18666666666666668,
+      "mean_abs_error_per_image_class": 0.02666666666666667,
+      "mean_abs_error_per_image_class_region": 0.011587301587301587,
+      "exact_total_images": 491,
+      "objects_predicted": 529,
+      "target_objects": 519,
+      "centroid_matches": 458,
+      "centroid_precision": 0.8657844990548205,
+      "centroid_recall": 0.882466281310212,
+      "centroid_f1": 0.8740458015267175,
+      "matched_centroid_mean_distance_input_px": 2.8882772545607573,
+      "matched_location_accuracy": 0.9694323144104804,
+      "location_recall_all_ground_truth": 0.8554913294797688
+    },
+    "toy_car": {
+      "total_mae_per_image": 0.3283333333333333,
+      "mean_abs_error_per_image_class": 0.04690476190476191,
+      "mean_abs_error_per_image_class_region": 0.018492063492063494,
+      "exact_total_images": 420,
+      "objects_predicted": 498,
+      "target_objects": 579,
+      "centroid_matches": 417,
+      "centroid_precision": 0.8373493975903614,
+      "centroid_recall": 0.7202072538860104,
+      "centroid_f1": 0.7743732590529248,
+      "matched_centroid_mean_distance_input_px": 2.738563413502669,
+      "matched_location_accuracy": 0.9904076738609112,
+      "location_recall_all_ground_truth": 0.7132987910189983
+    }
+  },
+  "0.7": {
+    "box": {
+      "total_mae_per_image": 0.16833333333333333,
+      "mean_abs_error_per_image_class": 0.024047619047619047,
+      "mean_abs_error_per_image_class_region": 0.010873015873015873,
+      "exact_total_images": 500,
+      "objects_predicted": 496,
+      "target_objects": 519,
+      "centroid_matches": 446,
+      "centroid_precision": 0.8991935483870968,
+      "centroid_recall": 0.859344894026975,
+      "centroid_f1": 0.8788177339901477,
+      "matched_centroid_mean_distance_input_px": 2.9537743285860896,
+      "matched_location_accuracy": 0.9708520179372198,
+      "location_recall_all_ground_truth": 0.8342967244701349
+    },
+    "toy_car": {
+      "total_mae_per_image": 0.33666666666666667,
+      "mean_abs_error_per_image_class": 0.048095238095238094,
+      "mean_abs_error_per_image_class_region": 0.01873015873015873,
+      "exact_total_images": 416,
+      "objects_predicted": 449,
+      "target_objects": 579,
+      "centroid_matches": 394,
+      "centroid_precision": 0.8775055679287305,
+      "centroid_recall": 0.6804835924006909,
+      "centroid_f1": 0.7665369649805448,
+      "matched_centroid_mean_distance_input_px": 2.7711328923697183,
+      "matched_location_accuracy": 0.9898477157360406,
+      "location_recall_all_ground_truth": 0.6735751295336787
+    }
+  },
+  "0.8": {
+    "box": {
+      "total_mae_per_image": 0.19666666666666666,
+      "mean_abs_error_per_image_class": 0.028095238095238097,
+      "mean_abs_error_per_image_class_region": 0.011111111111111112,
+      "exact_total_images": 486,
+      "objects_predicted": 435,
+      "target_objects": 519,
+      "centroid_matches": 409,
+      "centroid_precision": 0.9402298850574713,
+      "centroid_recall": 0.7880539499036608,
+      "centroid_f1": 0.8574423480083857,
+      "matched_centroid_mean_distance_input_px": 2.9828850058884067,
+      "matched_location_accuracy": 0.9779951100244498,
+      "location_recall_all_ground_truth": 0.7707129094412332
+    },
+    "toy_car": {
+      "total_mae_per_image": 0.37166666666666665,
+      "mean_abs_error_per_image_class": 0.0530952380952381,
+      "mean_abs_error_per_image_class_region": 0.019920634920634922,
+      "exact_total_images": 403,
+      "objects_predicted": 400,
+      "target_objects": 579,
+      "centroid_matches": 362,
+      "centroid_precision": 0.905,
+      "centroid_recall": 0.6252158894645942,
+      "centroid_f1": 0.7395301327885597,
+      "matched_centroid_mean_distance_input_px": 2.8084631322174327,
+      "matched_location_accuracy": 0.988950276243094,
+      "location_recall_all_ground_truth": 0.6183074265975821
+    }
+  },
+  "0.85": {
+    "box": {
+      "total_mae_per_image": 0.225,
+      "mean_abs_error_per_image_class": 0.03214285714285714,
+      "mean_abs_error_per_image_class_region": 0.012301587301587301,
+      "exact_total_images": 473,
+      "objects_predicted": 406,
+      "target_objects": 519,
+      "centroid_matches": 386,
+      "centroid_precision": 0.9507389162561576,
+      "centroid_recall": 0.74373795761079,
+      "centroid_f1": 0.8345945945945946,
+      "matched_centroid_mean_distance_input_px": 3.035652338303162,
+      "matched_location_accuracy": 0.9766839378238342,
+      "location_recall_all_ground_truth": 0.7263969171483622
+    },
+    "toy_car": {
+      "total_mae_per_image": 0.3983333333333333,
+      "mean_abs_error_per_image_class": 0.0569047619047619,
+      "mean_abs_error_per_image_class_region": 0.021507936507936507,
+      "exact_total_images": 389,
+      "objects_predicted": 366,
+      "target_objects": 579,
+      "centroid_matches": 335,
+      "centroid_precision": 0.9153005464480874,
+      "centroid_recall": 0.5785837651122625,
+      "centroid_f1": 0.708994708994709,
+      "matched_centroid_mean_distance_input_px": 2.737091482228638,
+      "matched_location_accuracy": 0.9880597014925373,
+      "location_recall_all_ground_truth": 0.5716753022452504
+    }
+  },
+  "0.9": {
+    "box": {
+      "total_mae_per_image": 0.305,
+      "mean_abs_error_per_image_class": 0.04357142857142857,
+      "mean_abs_error_per_image_class_region": 0.015793650793650794,
+      "exact_total_images": 428,
+      "objects_predicted": 342,
+      "target_objects": 519,
+      "centroid_matches": 331,
+      "centroid_precision": 0.9678362573099415,
+      "centroid_recall": 0.6377649325626205,
+      "centroid_f1": 0.7688734030197445,
+      "matched_centroid_mean_distance_input_px": 3.007208098177522,
+      "matched_location_accuracy": 0.9758308157099698,
+      "location_recall_all_ground_truth": 0.6223506743737958
+    },
+    "toy_car": {
+      "total_mae_per_image": 0.44333333333333336,
+      "mean_abs_error_per_image_class": 0.06333333333333334,
+      "mean_abs_error_per_image_class_region": 0.023174603174603174,
+      "exact_total_images": 369,
+      "objects_predicted": 329,
+      "target_objects": 579,
+      "centroid_matches": 305,
+      "centroid_precision": 0.9270516717325228,
+      "centroid_recall": 0.5267702936096719,
+      "centroid_f1": 0.6718061674008811,
+      "matched_centroid_mean_distance_input_px": 2.7295354257910374,
+      "matched_location_accuracy": 0.9901639344262295,
+      "location_recall_all_ground_truth": 0.5215889464594128
+    }
+  }
+}
