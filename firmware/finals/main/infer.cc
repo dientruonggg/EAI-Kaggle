@@ -106,7 +106,29 @@ int infer_detect_th(const uint8_t *rgb, det_t *out, int max, float thresh)
     if (!s_det) return -1;
     if (thresh < 0.15F || thresh > 0.90F) thresh = CONF_THRESH;
     TfLiteTensor *in = s_det->input(0);
-    for (int i = 0; i < IMG_BYTES; i++) in->data.int8[i] = s_lut[rgb[i]];
+    /* Auto-contrast nhe cho anh OV7670 (khong anh huong anh flat_gray co hi-lo < 30) */
+    uint32_t hist[256] = {0};
+    const int npix = IMG_W * IMG_H;
+    for (int i = 0; i < IMG_BYTES; i += 3) {
+        const uint8_t y = (uint8_t)((rgb[i] * 77U + rgb[i + 1] * 150U + rgb[i + 2] * 29U) >> 8);
+        hist[y]++;
+    }
+    int lo = 0, hi = 255;
+    uint32_t acc = 0;
+    for (int v = 0; v < 256; ++v) { acc += hist[v]; if (acc >= (uint32_t)(npix / 100)) { lo = v; break; } }
+    acc = 0;
+    for (int v = 255; v >= 0; --v) { acc += hist[v]; if (acc >= (uint32_t)(npix / 100)) { hi = v; break; } }
+    if (hi - lo >= 30 && (lo > 15 || hi < 238)) {
+        uint8_t stretch[256];
+        const float scale = 242.0F / (float)(hi - lo);
+        for (int v = 0; v < 256; ++v) {
+            int sv = (int)std::lrint((v - lo) * scale) + 6;
+            stretch[v] = (uint8_t)(sv < 0 ? 0 : (sv > 255 ? 255 : sv));
+        }
+        for (int i = 0; i < IMG_BYTES; i++) in->data.int8[i] = s_lut[stretch[rgb[i]]];
+    } else {
+        for (int i = 0; i < IMG_BYTES; i++) in->data.int8[i] = s_lut[rgb[i]];
+    }
     if (s_det->Invoke() != kTfLiteOk) return -1;
 
     const bbox::Tensor p3c{s_p3_cls->data.int8, fpn_bbox::kFineH256, fpn_bbox::kFineW256, s_p3_cls->params.scale, s_p3_cls->params.zero_point};

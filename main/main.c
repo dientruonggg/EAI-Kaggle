@@ -174,16 +174,16 @@ static esp_err_t run_post(httpd_req_t *req)
 
     static det_t d[MAX_DETS];
     static det_t d_th[MAX_DETS];
-    float th = 0.38F;
+    float th = 0.55F;
     char qstr[32] = {0}, th_str[16] = {0};
     if (httpd_req_get_url_query_str(req, qstr, sizeof(qstr)) == ESP_OK &&
         httpd_query_key_value(qstr, "th", th_str, sizeof(th_str)) == ESP_OK) {
         float v = strtof(th_str, NULL);
-        if (v >= 0.15F && v <= 0.90F) th = v;
+        if (v >= 0.15F && v <= 0.95F) th = v;
     }
     int64_t t0 = esp_timer_get_time();
-    /* Tra ve tat ca box >= 0.20 sau NMS de Web UI keo thanh truot loc 0ms tren cung 1 anh */
-    int n = infer_detect_th(s_body, d, MAX_DETS, 0.20F);
+    /* Tra ve tat ca box >= 0.22 sau WBF + NMS de Web UI keo thanh truot loc 0ms tren cung 1 anh */
+    int n = infer_detect_th(s_body, d, MAX_DETS, 0.22F);
     int n_th = 0;
     for (int i = 0; i < n; ++i) {
         if (d[i].score >= th) d_th[n_th++] = d[i];

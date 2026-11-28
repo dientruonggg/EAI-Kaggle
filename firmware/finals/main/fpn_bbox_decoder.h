@@ -2,6 +2,7 @@
 
 #include <algorithm>
 #include <array>
+#include <cmath>
 
 #include "bbox_decoder.h"
 
@@ -88,7 +89,7 @@ void DecodeSpec(bbox::Tensor p3_cls, bbox::Tensor p3_box,
                 const float y1 = std::clamp(cy - dist[1], 0.0F, static_cast<float>(Height));
                 const float x2 = std::clamp(cx + dist[2], 0.0F, static_cast<float>(Width));
                 const float y2 = std::clamp(cy + dist[3], 0.0F, static_cast<float>(Height));
-                if (x2 > x1 && y2 > y1 && count < MaxCandidates) {
+                if ((x2 - x1) >= 6.0F && (y2 - y1) >= 6.0F && count < MaxCandidates) {
                     scratch.candidates[count++] = {best_c, x1, y1, x2, y2, best_score};
                 }
             }
@@ -111,8 +112,13 @@ void DecodeSpec(bbox::Tensor p3_cls, bbox::Tensor p3_box,
     int emitted = 0;
     for (int i = 0; i < count && emitted < bbox::kMaxDetections; ++i) {
         if (scratch.removed[i]) continue;
-        if (!emit(boxes[i])) return;
-        ++emitted;
+        float wx1 = boxes[i].x1 * boxes[i].score;
+        float wy1 = boxes[i].y1 * boxes[i].score;
+        float wx2 = boxes[i].x2 * boxes[i].score;
+        float wy2 = boxes[i].y2 * boxes[i].score;
+        float wsum = boxes[i].score;
+        int supp = 0;
+        const float area_i = (boxes[i].x2 - boxes[i].x1) * (boxes[i].y2 - boxes[i].y1);
         for (int j = i + 1; j < count; ++j) {
             if (scratch.removed[j]) continue;
             const bool same_cls = (boxes[i].class_id == boxes[j].class_id);
@@ -123,14 +129,47 @@ void DecodeSpec(bbox::Tensor p3_cls, bbox::Tensor p3_box,
             const float ix2 = std::min(boxes[i].x2, boxes[j].x2);
             const float iy2 = std::min(boxes[i].y2, boxes[j].y2);
             const float inter = std::max(0.0F, ix2 - ix1) * std::max(0.0F, iy2 - iy1);
-            const float area_i = (boxes[i].x2 - boxes[i].x1) * (boxes[i].y2 - boxes[i].y1);
             const float area_j = (boxes[j].x2 - boxes[j].x1) * (boxes[j].y2 - boxes[j].y1);
             const float min_area = std::min(area_i, area_j);
             const float iomin = (min_area > 0.0F) ? (inter / min_area) : 0.0F;
-            if (bbox::IoU(boxes[i], boxes[j]) > limit || iomin > iomin_limit) {
+            const float iou = bbox::IoU(boxes[i], boxes[j]);
+            if (iou > limit || iomin > iomin_limit) {
                 scratch.removed[j] = true;
+                if (same_cls) {
+                    ++supp;
+                    if (iou > 0.50F) {
+                        const float w = boxes[j].score;
+                        wx1 += boxes[j].x1 * w;
+                        wy1 += boxes[j].y1 * w;
+                        wx2 += boxes[j].x2 * w;
+                        wy2 += boxes[j].y2 * w;
+                        wsum += w;
+                    }
+                }
             }
         }
+        bbox::Detection fused = boxes[i];
+        fused.x1 = wx1 / wsum;
+        fused.y1 = wy1 / wsum;
+        fused.x2 = wx2 / wsum;
+        fused.y2 = wy2 / wsum;
+        const float s_clamped = std::clamp(boxes[i].score, 1e-4F, 1.0F - 1e-4F);
+        const float logit = std::log(s_clamped / (1.0F - s_clamped));
+        const float bonus = (supp >= 1) ? (0.14F * static_cast<float>(std::min(supp, 3))) : -0.35F;
+        fused.score = bbox::Sigmoid((logit - 0.08F + bonus) * 1.65F);
+        boxes[emitted++] = fused;
+    }
+    for (int i = 1; i < emitted; ++i) {
+        const auto val = boxes[i];
+        int j = i;
+        while (j > 0 && boxes[j - 1].score < val.score) {
+            boxes[j] = boxes[j - 1];
+            --j;
+        }
+        boxes[j] = val;
+    }
+    for (int i = 0; i < emitted; ++i) {
+        if (!emit(boxes[i])) return;
     }
 }
 
